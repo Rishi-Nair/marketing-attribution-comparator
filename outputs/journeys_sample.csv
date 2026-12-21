@@ -1,0 +1,2001 @@
+user_id,journey,converted
+0,Paid Social > Paid Social > Affiliate > Paid Search > Affiliate > Paid Search,0
+1,Display > Organic Search > Organic Search > Paid Search > Email > Display,0
+2,Paid Social > Direct,0
+3,Email,0
+4,Paid Social > Direct > Email > Paid Search,0
+5,Display > Paid Social > Paid Search,0
+6,Paid Social > Paid Social > Email > Paid Social > Affiliate,0
+7,Display > Direct > Paid Search > Paid Search,0
+8,Paid Social > Affiliate,0
+9,Organic Search > Paid Search,0
+10,Organic Search > Paid Search,0
+11,Organic Search > Display > Organic Search > Paid Social > Affiliate > Display,0
+12,Paid Social > Direct,0
+13,Email,0
+14,Display > Direct,0
+15,Paid Search > Display,0
+16,Display,0
+17,Display > Organic Search > Organic Search > Display > Paid Search > Organic Search,1
+18,Organic Search > Paid Search > Paid Search,0
+19,Paid Search,0
+20,Organic Search,0
+21,Organic Search,0
+22,Display > Display > Paid Search > Direct,0
+23,Organic Search > Direct > Paid Search,0
+24,Paid Search,0
+25,Paid Search > Paid Search,0
+26,Display > Organic Search > Direct > Affiliate,0
+27,Paid Social > Paid Social > Display > Affiliate > Display > Email > Direct,0
+28,Organic Search > Paid Search > Display > Display > Email > Direct > Paid Search > Email,0
+29,Paid Search,0
+30,Paid Search,0
+31,Organic Search,0
+32,Paid Social > Display > Organic Search > Organic Search > Paid Social > Email,0
+33,Paid Social > Display,0
+34,Paid Social > Paid Social > Paid Search > Affiliate > Paid Social,0
+35,Organic Search > Organic Search > Email,0
+36,Display > Direct,0
+37,Display,0
+38,Display > Email > Email > Direct > Direct > Paid Search > Direct > Direct,1
+39,Paid Social > Display > Email > Affiliate > Affiliate,0
+40,Display > Paid Search,0
+41,Email,0
+42,Paid Social,0
+43,Affiliate,0
+44,Paid Social,0
+45,Paid Social > Email,0
+46,Organic Search > Direct > Paid Search,0
+47,Paid Social > Email,1
+48,Paid Social > Paid Search > Email > Display > Display > Paid Search > Paid Search > Email > Affiliate,0
+49,Organic Search > Display > Affiliate,0
+50,Paid Search > Organic Search > Paid Search,0
+51,Affiliate > Organic Search > Direct,0
+52,Display > Direct > Direct,0
+53,Paid Social > Display > Paid Social > Email > Paid Search > Organic Search,1
+54,Organic Search > Paid Social > Paid Social > Paid Search,0
+55,Paid Social > Paid Search,0
+56,Organic Search > Paid Social > Display > Email > Email > Direct,0
+57,Paid Social > Direct,0
+58,Display > Email,0
+59,Organic Search > Organic Search,0
+60,Display > Paid Social > Direct > Direct > Paid Search > Paid Search,0
+61,Paid Social > Affiliate > Paid Social > Email > Display > Display,0
+62,Display > Paid Social > Paid Social > Paid Search > Email,0
+63,Paid Search > Paid Search > Email,0
+64,Paid Social > Organic Search > Paid Search,0
+65,Paid Social > Email > Organic Search > Organic Search,0
+66,Display > Paid Social,0
+67,Paid Social > Organic Search,0
+68,Email > Paid Social > Paid Social > Paid Search > Paid Search > Direct,0
+69,Direct,0
+70,Display > Direct > Direct,0
+71,Paid Search,0
+72,Display > Paid Search,0
+73,Email > Direct > Paid Search > Email > Paid Search > Direct > Direct > Paid Search,0
+74,Affiliate > Organic Search > Direct > Direct > Paid Search,0
+75,Affiliate > Email > Affiliate,0
+76,Direct > Direct > Affiliate > Direct,0
+77,Paid Social > Organic Search,0
+78,Paid Social,0
+79,Display > Direct,0
+80,Email,0
+81,Display > Paid Search,1
+82,Display > Paid Search,1
+83,Paid Search > Affiliate > Organic Search > Paid Search,0
+84,Paid Social > Paid Search,0
+85,Direct > Direct,0
+86,Paid Search > Display,0
+87,Direct,0
+88,Paid Social > Paid Search > Paid Search > Paid Search,0
+89,Display > Display > Organic Search,0
+90,Display > Paid Search > Paid Search,0
+91,Affiliate,0
+92,Organic Search > Paid Search > Paid Search > Paid Search,0
+93,Organic Search > Paid Social > Display,0
+94,Display > Paid Social > Paid Social,0
+95,Paid Social > Organic Search > Paid Social > Paid Social > Organic Search > Paid Search,0
+96,Paid Social > Direct > Paid Social > Email,0
+97,Organic Search > Display > Email > Email > Email > Email,0
+98,Organic Search > Paid Social > Email > Direct,0
+99,Email > Display > Affiliate,0
+100,Paid Social > Paid Social > Email,0
+101,Organic Search > Organic Search > Paid Search > Affiliate > Organic Search > Direct,0
+102,Organic Search > Paid Social > Organic Search,1
+103,Organic Search > Organic Search,0
+104,Affiliate > Organic Search > Direct > Organic Search > Paid Search > Paid Social > Paid Search,1
+105,Organic Search > Organic Search > Organic Search > Paid Social > Organic Search > Display > Paid Search,1
+106,Display > Organic Search > Email > Display > Email,0
+107,Display > Paid Search > Affiliate,0
+108,Display > Paid Social > Direct,0
+109,Display > Organic Search,0
+110,Paid Search,0
+111,Organic Search > Paid Search,0
+112,Paid Search,0
+113,Display,0
+114,Paid Social > Paid Search > Direct,0
+115,Paid Social > Organic Search > Email > Direct > Email,0
+116,Display > Paid Social,0
+117,Paid Social > Email > Direct,0
+118,Display > Organic Search,0
+119,Paid Social,0
+120,Display > Email,0
+121,Paid Search,0
+122,Paid Social > Direct,0
+123,Paid Social,0
+124,Display > Direct,0
+125,Paid Search > Email,0
+126,Display > Paid Search > Direct > Display,0
+127,Paid Social > Paid Social > Affiliate > Direct > Organic Search,0
+128,Display > Paid Search,0
+129,Direct,0
+130,Paid Social > Paid Search,0
+131,Affiliate,0
+132,Paid Social > Paid Search,0
+133,Affiliate,0
+134,Paid Search,0
+135,Display > Display > Email,0
+136,Paid Search > Organic Search > Display,0
+137,Paid Social > Display > Paid Search > Paid Search > Paid Social > Paid Social > Organic Search,0
+138,Display > Paid Social > Organic Search > Direct,0
+139,Paid Social > Affiliate,0
+140,Paid Social > Email > Paid Social > Organic Search,0
+141,Email,0
+142,Display > Paid Search > Paid Search,0
+143,Direct,0
+144,Paid Social > Affiliate,1
+145,Paid Social > Paid Social > Affiliate,0
+146,Display > Display > Direct > Paid Search,0
+147,Paid Social > Paid Social > Organic Search > Affiliate > Direct > Direct,0
+148,Email > Paid Search > Paid Search > Email > Paid Social > Paid Search > Organic Search > Direct,0
+149,Direct > Direct > Direct > Direct > Email,0
+150,Affiliate,0
+151,Email > Display > Display > Affiliate,0
+152,Organic Search > Email > Email,0
+153,Paid Search,0
+154,Display > Paid Search,0
+155,Paid Social > Paid Search > Paid Search,0
+156,Display > Organic Search > Paid Search,0
+157,Paid Search > Paid Social > Email > Email,0
+158,Direct > Paid Social > Organic Search > Organic Search > Email > Paid Search,0
+159,Organic Search > Display > Display > Paid Search > Email,0
+160,Email > Organic Search > Paid Search,0
+161,Paid Social > Direct > Display > Paid Search > Direct,0
+162,Display > Paid Search > Paid Search,0
+163,Organic Search > Affiliate,0
+164,Affiliate,0
+165,Affiliate,0
+166,Paid Social,0
+167,Display > Paid Social > Email > Email,1
+168,Email,0
+169,Paid Social > Paid Social > Paid Social > Organic Search > Paid Search,0
+170,Direct > Direct,0
+171,Paid Social > Display > Paid Search > Paid Social > Display > Affiliate > Organic Search > Direct > Paid Search > Direct,0
+172,Organic Search > Paid Search > Direct,0
+173,Paid Search,0
+174,Email > Email,0
+175,Paid Social > Paid Search,0
+176,Paid Search,1
+177,Paid Social > Paid Social > Display > Email,0
+178,Paid Social,0
+179,Paid Social > Paid Search,0
+180,Paid Search > Organic Search > Email > Email,0
+181,Organic Search > Direct,0
+182,Organic Search > Paid Social > Paid Search,0
+183,Paid Search,0
+184,Paid Social > Display > Affiliate > Paid Search,1
+185,Organic Search > Paid Search,1
+186,Direct,0
+187,Paid Search > Display > Paid Social > Direct > Paid Search,0
+188,Paid Social > Display > Direct,0
+189,Paid Social > Direct,1
+190,Paid Social > Email > Organic Search > Display,0
+191,Paid Social > Display > Paid Search > Paid Social > Paid Social > Direct > Direct > Affiliate > Affiliate > Paid Search,1
+192,Paid Search > Organic Search > Paid Search > Email,1
+193,Paid Social > Display > Display > Direct,0
+194,Email > Email > Paid Social > Paid Search > Direct,1
+195,Direct > Email > Affiliate > Organic Search > Affiliate > Display > Email > Paid Search > Paid Search > Affiliate > Organic Search,0
+196,Display,0
+197,Paid Social > Display,0
+198,Organic Search > Direct,1
+199,Display > Email > Email,0
+200,Display > Email,0
+201,Paid Search > Organic Search,0
+202,Paid Social > Paid Search > Affiliate > Affiliate > Direct > Direct,0
+203,Affiliate > Paid Search > Email > Organic Search > Paid Search > Paid Search,0
+204,Direct > Affiliate,0
+205,Organic Search > Display > Direct,0
+206,Display > Display,1
+207,Paid Social > Paid Search,0
+208,Organic Search > Paid Search > Affiliate > Direct > Email,0
+209,Paid Social > Email,0
+210,Paid Search,0
+211,Display > Affiliate > Paid Search > Organic Search > Organic Search,0
+212,Display > Display > Direct > Affiliate > Email,1
+213,Paid Search > Affiliate > Email > Direct > Email,0
+214,Organic Search > Affiliate > Paid Search,0
+215,Direct,0
+216,Paid Social > Organic Search > Direct,0
+217,Display > Organic Search > Direct,1
+218,Paid Social > Paid Social > Paid Search > Affiliate > Paid Search > Paid Search,0
+219,Display > Display > Display > Direct,0
+220,Organic Search,0
+221,Display > Paid Search > Affiliate,0
+222,Affiliate,0
+223,Direct,0
+224,Display > Paid Search > Organic Search > Direct > Email > Direct,0
+225,Organic Search,0
+226,Email > Paid Social,0
+227,Organic Search > Affiliate,0
+228,Email > Organic Search,0
+229,Paid Social > Organic Search > Paid Search > Display > Direct > Paid Search,0
+230,Direct > Affiliate > Email,0
+231,Display > Email,0
+232,Display > Paid Search > Direct,0
+233,Email,0
+234,Display > Paid Search,0
+235,Display > Display > Direct,0
+236,Display > Affiliate > Paid Search > Paid Social,0
+237,Direct,0
+238,Paid Social > Email,0
+239,Organic Search > Email,1
+240,Paid Search > Affiliate > Display > Organic Search,0
+241,Paid Search,0
+242,Direct > Direct > Direct > Display > Email > Email > Email,0
+243,Organic Search > Paid Social > Direct,0
+244,Display > Paid Search > Email > Paid Social,0
+245,Organic Search > Display > Organic Search > Direct,0
+246,Email,0
+247,Paid Search,0
+248,Affiliate > Organic Search,0
+249,Affiliate,0
+250,Paid Social > Direct,0
+251,Organic Search,0
+252,Paid Social > Display > Display > Paid Social > Organic Search > Email,0
+253,Paid Search > Paid Social > Direct,1
+254,Display > Display > Direct,0
+255,Organic Search > Affiliate,0
+256,Paid Social > Paid Social > Paid Social > Display > Display > Paid Search,0
+257,Affiliate > Direct > Paid Social > Paid Search > Paid Search,0
+258,Organic Search > Paid Search > Paid Search > Affiliate > Paid Search,1
+259,Direct,0
+260,Paid Search > Paid Search,0
+261,Direct,0
+262,Email,0
+263,Affiliate > Direct > Paid Search > Affiliate > Paid Search > Email,0
+264,Paid Social > Direct,0
+265,Organic Search > Organic Search > Affiliate > Paid Search,1
+266,Display > Direct,0
+267,Direct > Paid Social > Email > Paid Search > Affiliate > Direct > Affiliate > Affiliate > Display > Email,1
+268,Organic Search > Paid Search > Email > Affiliate > Paid Search > Organic Search > Email > Paid Search,1
+269,Email > Organic Search > Paid Search,0
+270,Email > Paid Social > Direct > Email > Organic Search > Paid Search,0
+271,Display > Organic Search > Display > Affiliate > Affiliate,0
+272,Paid Search > Affiliate,0
+273,Display > Organic Search > Organic Search > Organic Search > Affiliate > Paid Social > Display,0
+274,Paid Search,0
+275,Organic Search,0
+276,Display > Display > Display > Organic Search > Paid Social > Paid Social > Direct > Paid Search > Email > Paid Search,0
+277,Organic Search,0
+278,Organic Search > Display > Paid Social,0
+279,Display > Paid Social > Direct > Paid Search > Display > Direct,1
+280,Display > Email > Paid Social > Direct > Direct > Email > Email > Paid Search > Affiliate > Affiliate > Paid Search,1
+281,Paid Search > Paid Search > Display > Direct > Email > Affiliate,0
+282,Affiliate > Display > Affiliate > Paid Search > Direct > Direct,0
+283,Email > Direct > Affiliate,0
+284,Display > Display > Paid Social > Affiliate > Email > Organic Search > Direct,0
+285,Email,0
+286,Direct > Paid Social,1
+287,Affiliate,0
+288,Organic Search > Affiliate > Paid Social,0
+289,Paid Social > Affiliate,0
+290,Email,0
+291,Email > Email > Affiliate,0
+292,Organic Search,0
+293,Paid Social > Organic Search,0
+294,Organic Search,0
+295,Affiliate,0
+296,Affiliate,0
+297,Organic Search > Paid Search,0
+298,Email,0
+299,Paid Social > Paid Social > Organic Search > Direct,0
+300,Display,0
+301,Display > Email,0
+302,Paid Search,0
+303,Affiliate,0
+304,Affiliate,0
+305,Display > Display > Organic Search > Paid Social > Display > Organic Search,0
+306,Email > Affiliate,0
+307,Direct > Paid Social > Email > Direct > Paid Search,0
+308,Display > Direct > Paid Search,0
+309,Paid Search > Direct,1
+310,Email > Display > Paid Social > Paid Search > Paid Social > Direct > Paid Search > Email > Email,0
+311,Organic Search,0
+312,Paid Social > Organic Search > Direct > Affiliate > Direct > Display > Email,0
+313,Display > Paid Search,0
+314,Paid Search > Paid Social > Email > Email,0
+315,Paid Search > Display > Direct > Paid Social,0
+316,Affiliate,0
+317,Organic Search,0
+318,Display > Paid Search > Paid Social > Email > Direct,1
+319,Paid Social > Paid Search > Direct,0
+320,Organic Search,0
+321,Direct > Organic Search > Paid Social > Affiliate,0
+322,Display > Email,0
+323,Email > Affiliate > Paid Social,0
+324,Paid Search > Direct,0
+325,Email,0
+326,Direct,0
+327,Organic Search > Direct > Paid Search,0
+328,Paid Social > Display > Display > Affiliate > Paid Search > Display > Paid Search > Email > Paid Social > Affiliate,0
+329,Organic Search > Email > Direct > Affiliate,0
+330,Display > Affiliate,0
+331,Paid Social > Paid Search > Paid Search > Affiliate > Paid Search > Affiliate,1
+332,Organic Search > Organic Search,0
+333,Paid Social > Affiliate,0
+334,Direct > Direct,1
+335,Display > Paid Social > Email,0
+336,Paid Search > Email > Organic Search,1
+337,Display > Display > Paid Search > Organic Search > Paid Search > Paid Search,0
+338,Organic Search > Email,0
+339,Display > Affiliate,0
+340,Affiliate > Email,0
+341,Paid Social > Affiliate > Paid Search,0
+342,Paid Search > Display > Display > Paid Social > Paid Social > Paid Search > Paid Search > Direct,0
+343,Paid Social > Display > Display > Paid Social > Paid Search > Direct > Paid Search > Direct,0
+344,Organic Search > Affiliate,0
+345,Paid Social > Email,0
+346,Paid Search,0
+347,Display > Organic Search > Display > Paid Social > Email > Paid Search > Direct > Email,0
+348,Organic Search,0
+349,Paid Social > Display > Direct > Organic Search,0
+350,Display > Direct,0
+351,Display > Direct > Paid Search > Direct,0
+352,Paid Social > Direct,0
+353,Email > Email,0
+354,Display > Paid Social,0
+355,Paid Search > Paid Search > Direct,0
+356,Paid Social > Paid Social > Paid Social > Paid Search > Paid Search > Affiliate,0
+357,Paid Social > Affiliate,0
+358,Organic Search > Paid Search,0
+359,Direct,0
+360,Paid Social > Direct > Display,0
+361,Paid Social > Affiliate > Paid Search > Email > Paid Social > Paid Search,0
+362,Email > Display > Paid Search,0
+363,Display > Direct,0
+364,Paid Social > Display,0
+365,Organic Search > Email,0
+366,Direct,0
+367,Display > Direct,0
+368,Paid Social > Paid Search,0
+369,Paid Search,0
+370,Paid Social > Email,0
+371,Paid Search > Paid Social > Email > Affiliate,0
+372,Display > Paid Search > Display > Organic Search > Display,0
+373,Email,0
+374,Display > Direct > Paid Search > Display > Direct > Direct,0
+375,Paid Social > Paid Search,0
+376,Paid Social > Organic Search,0
+377,Email > Display > Direct > Direct > Affiliate,0
+378,Paid Social > Display > Paid Search > Affiliate > Email,0
+379,Email > Email > Display > Paid Search,0
+380,Paid Search,0
+381,Affiliate,0
+382,Affiliate,0
+383,Paid Social > Paid Search,0
+384,Affiliate,0
+385,Paid Social > Organic Search > Paid Social > Display > Email,0
+386,Paid Search,0
+387,Paid Social > Organic Search > Paid Social > Direct,0
+388,Paid Social > Direct,1
+389,Paid Social > Paid Search > Paid Social > Affiliate > Affiliate,0
+390,Paid Social,0
+391,Paid Social > Display > Display,0
+392,Display,0
+393,Paid Social > Paid Social > Organic Search,0
+394,Direct > Email > Paid Social,0
+395,Paid Social > Organic Search > Organic Search > Email > Display > Paid Search,0
+396,Organic Search,0
+397,Direct > Paid Search > Paid Social > Direct > Direct > Affiliate > Affiliate > Paid Search > Email > Direct > Paid Search,0
+398,Affiliate,0
+399,Paid Social > Paid Search,0
+400,Direct,0
+401,Paid Social > Direct,0
+402,Organic Search > Display > Paid Search,0
+403,Display > Affiliate > Paid Search,1
+404,Organic Search > Paid Social > Paid Social > Email,0
+405,Display > Paid Social > Affiliate,0
+406,Email > Display > Email,1
+407,Display > Paid Search > Paid Search > Affiliate > Email > Affiliate,0
+408,Paid Social > Display > Organic Search > Paid Search > Direct,0
+409,Email > Paid Social > Paid Social > Paid Search > Email > Affiliate,0
+410,Email > Direct,0
+411,Paid Social > Display > Paid Social > Direct > Email > Paid Search,0
+412,Paid Social > Email,0
+413,Email > Paid Social > Display > Paid Social > Organic Search > Paid Search,0
+414,Paid Search > Organic Search > Direct,0
+415,Display > Direct,0
+416,Direct > Email > Display > Affiliate > Direct,0
+417,Display > Paid Social > Direct > Display > Paid Search,0
+418,Paid Search > Organic Search > Affiliate,0
+419,Organic Search > Email,0
+420,Paid Social > Organic Search > Display > Paid Search > Email,0
+421,Affiliate > Direct,0
+422,Organic Search > Direct > Direct > Direct > Display,0
+423,Display > Organic Search > Direct > Email,0
+424,Display > Paid Search,0
+425,Organic Search > Direct,0
+426,Paid Social > Paid Search,0
+427,Organic Search,0
+428,Email > Direct > Direct,0
+429,Email,0
+430,Affiliate,0
+431,Paid Social > Organic Search,0
+432,Display > Email,0
+433,Paid Social,0
+434,Display > Display > Paid Search > Affiliate,1
+435,Affiliate > Paid Search,0
+436,Paid Search > Affiliate > Affiliate > Direct > Email > Direct,0
+437,Affiliate,0
+438,Paid Social > Paid Social > Paid Social > Paid Search > Email,0
+439,Paid Social > Email,0
+440,Display > Paid Search > Direct,1
+441,Affiliate > Direct > Paid Search > Paid Search,0
+442,Display > Direct,0
+443,Display > Paid Search > Affiliate > Affiliate > Paid Search,0
+444,Email > Paid Search,1
+445,Paid Social > Display > Display > Paid Search > Direct > Paid Social > Paid Social > Direct > Affiliate,0
+446,Display > Paid Search > Paid Search > Paid Search,0
+447,Display > Paid Social > Paid Social > Direct > Organic Search > Paid Search,0
+448,Display > Display > Organic Search > Organic Search > Email > Affiliate > Direct > Affiliate,0
+449,Paid Search,0
+450,Display > Affiliate > Direct > Direct > Direct > Direct > Paid Search > Paid Social > Affiliate,0
+451,Display > Direct,0
+452,Display > Email,0
+453,Email > Affiliate,0
+454,Direct > Direct,0
+455,Email > Paid Search,0
+456,Paid Social,0
+457,Direct,0
+458,Email > Display > Direct > Paid Search,0
+459,Organic Search > Paid Social > Paid Search,1
+460,Paid Social,0
+461,Organic Search > Display > Paid Search > Affiliate > Paid Search,0
+462,Paid Social > Paid Search,0
+463,Organic Search,0
+464,Organic Search > Organic Search,0
+465,Email,0
+466,Organic Search > Email,0
+467,Affiliate,0
+468,Display > Direct > Email,0
+469,Organic Search > Paid Social > Organic Search > Email,0
+470,Email > Display,0
+471,Paid Search > Direct,0
+472,Display > Paid Social > Paid Search > Paid Social > Paid Social > Direct > Paid Search > Paid Search > Affiliate,1
+473,Direct > Organic Search > Paid Search > Email,0
+474,Paid Search > Direct,1
+475,Display > Display > Display > Display > Affiliate > Affiliate > Affiliate,0
+476,Affiliate,0
+477,Paid Social > Paid Social,0
+478,Paid Social > Paid Social > Display > Email,0
+479,Display > Paid Search,1
+480,Paid Social > Paid Social > Email > Direct,0
+481,Paid Social > Email > Organic Search,0
+482,Paid Social > Paid Search > Paid Search > Affiliate,0
+483,Direct,0
+484,Paid Search > Display > Organic Search > Email > Affiliate > Direct > Email > Email > Display,0
+485,Display > Organic Search,0
+486,Organic Search > Direct,1
+487,Display > Paid Search > Direct,1
+488,Paid Social,0
+489,Organic Search,0
+490,Organic Search,0
+491,Paid Social > Paid Search > Affiliate,0
+492,Organic Search,0
+493,Display > Paid Social > Paid Search > Organic Search,0
+494,Paid Social > Display > Email > Paid Social > Paid Search,0
+495,Paid Social,0
+496,Organic Search,0
+497,Display > Direct > Organic Search > Organic Search,0
+498,Display > Paid Social > Affiliate > Paid Search > Direct > Paid Search > Direct > Display,1
+499,Paid Search > Direct > Direct > Direct,0
+500,Paid Social,0
+501,Paid Social > Organic Search,1
+502,Organic Search,0
+503,Direct > Direct,0
+504,Display > Paid Social,0
+505,Paid Social > Direct > Paid Search > Email,0
+506,Organic Search > Email > Organic Search > Paid Search > Paid Search > Paid Search,0
+507,Paid Search,0
+508,Paid Social > Display > Paid Social > Direct > Paid Social > Direct > Paid Search > Paid Search,0
+509,Organic Search > Email > Direct > Organic Search > Email,1
+510,Paid Search > Direct > Affiliate > Affiliate > Organic Search,1
+511,Paid Social > Paid Social > Organic Search > Display > Email > Direct > Paid Search,0
+512,Paid Search > Direct,0
+513,Direct > Paid Search > Affiliate,0
+514,Paid Social > Organic Search > Paid Social > Paid Search > Organic Search > Paid Search > Organic Search > Paid Social,0
+515,Direct > Direct > Paid Search,0
+516,Direct,0
+517,Display > Organic Search > Paid Search > Affiliate,0
+518,Affiliate > Paid Social > Paid Search > Email > Direct > Paid Search > Email,0
+519,Display > Affiliate,0
+520,Display > Organic Search > Paid Social > Affiliate,0
+521,Email,0
+522,Display > Direct > Direct > Direct > Affiliate > Direct > Paid Search,0
+523,Display,0
+524,Email > Affiliate,0
+525,Display > Display,0
+526,Display > Display > Direct,0
+527,Organic Search,0
+528,Affiliate,0
+529,Display > Direct > Direct > Paid Social > Direct,0
+530,Affiliate,0
+531,Paid Search > Organic Search > Organic Search,0
+532,Display > Display > Paid Search,0
+533,Organic Search > Paid Social > Organic Search > Email > Affiliate > Direct > Direct,1
+534,Affiliate > Direct > Paid Search > Direct > Affiliate > Paid Search > Display,0
+535,Paid Social > Direct,1
+536,Affiliate,0
+537,Paid Social > Direct,0
+538,Affiliate > Direct > Affiliate > Affiliate,0
+539,Organic Search > Organic Search > Email,0
+540,Email,0
+541,Email > Affiliate,0
+542,Direct > Email > Organic Search,0
+543,Affiliate,0
+544,Email > Direct > Direct,0
+545,Affiliate,0
+546,Email > Affiliate,0
+547,Paid Search > Email > Email > Direct,0
+548,Display > Paid Social > Direct,0
+549,Organic Search,0
+550,Direct,0
+551,Paid Social > Affiliate > Email > Display > Paid Social > Organic Search > Direct,0
+552,Display > Paid Search,0
+553,Email,0
+554,Display > Affiliate,0
+555,Paid Search > Direct > Email > Direct,0
+556,Display > Paid Social > Direct > Email > Affiliate > Paid Social > Display > Organic Search > Display > Direct,0
+557,Paid Social > Direct > Organic Search > Affiliate,0
+558,Display > Direct > Direct,0
+559,Email > Paid Social,0
+560,Affiliate > Affiliate,1
+561,Paid Search > Direct > Affiliate,1
+562,Organic Search,0
+563,Organic Search,0
+564,Paid Search,0
+565,Organic Search > Paid Social > Email > Organic Search > Direct > Direct,0
+566,Direct > Paid Search,0
+567,Display > Direct,1
+568,Display > Email,0
+569,Direct > Display > Display > Display,0
+570,Email,0
+571,Display > Email,0
+572,Display > Organic Search > Paid Social > Direct,0
+573,Direct,0
+574,Organic Search > Paid Social,0
+575,Direct,0
+576,Email,0
+577,Paid Social > Affiliate,0
+578,Organic Search > Direct,0
+579,Display > Display > Affiliate,0
+580,Display > Paid Social > Email > Paid Search,0
+581,Display > Display > Direct,0
+582,Paid Social > Direct,0
+583,Paid Search,0
+584,Paid Social > Paid Social > Affiliate > Paid Social > Affiliate,0
+585,Paid Social > Display > Organic Search,0
+586,Paid Social > Email > Organic Search > Paid Search > Direct > Direct > Direct,0
+587,Paid Search,0
+588,Display > Paid Social > Paid Search > Direct > Organic Search,1
+589,Paid Social > Affiliate > Organic Search,0
+590,Paid Social > Direct,0
+591,Affiliate > Organic Search > Direct > Affiliate > Paid Social > Affiliate > Paid Social,1
+592,Display > Paid Search,0
+593,Paid Social > Paid Search,0
+594,Paid Social > Display > Email > Affiliate,0
+595,Display > Direct > Affiliate > Affiliate,0
+596,Paid Search,0
+597,Paid Search,0
+598,Direct,0
+599,Email > Direct,0
+600,Paid Social > Direct,0
+601,Direct,0
+602,Paid Social > Email,0
+603,Direct,0
+604,Paid Social > Affiliate,0
+605,Organic Search > Paid Search,0
+606,Paid Social > Display > Organic Search,0
+607,Paid Social > Direct > Affiliate,0
+608,Affiliate,0
+609,Display > Direct > Paid Social > Paid Search > Display,0
+610,Paid Social > Display > Display > Direct,0
+611,Paid Social > Paid Social > Paid Social > Organic Search > Organic Search > Paid Search > Paid Search > Display > Direct > Paid Social,0
+612,Organic Search,0
+613,Paid Search,0
+614,Email > Display > Direct > Affiliate,1
+615,Direct > Email,0
+616,Direct,0
+617,Direct,0
+618,Organic Search > Email,0
+619,Display > Paid Search > Email > Affiliate,0
+620,Display > Direct,0
+621,Display > Email,0
+622,Paid Search,0
+623,Email,0
+624,Display > Display > Paid Social,0
+625,Affiliate,0
+626,Display > Paid Social > Paid Social > Display > Email > Affiliate,0
+627,Display > Paid Social,0
+628,Display > Email > Display > Paid Search,0
+629,Display > Direct,0
+630,Display > Display > Email > Email,0
+631,Email > Paid Social > Paid Social > Organic Search,0
+632,Paid Search > Display > Email > Direct > Affiliate,0
+633,Email,0
+634,Affiliate > Email,0
+635,Display > Paid Search > Direct > Email,0
+636,Email,0
+637,Organic Search,0
+638,Paid Social,0
+639,Paid Social > Email > Paid Social,0
+640,Paid Social > Organic Search > Paid Search > Paid Search,0
+641,Email,0
+642,Paid Social > Display > Email > Direct > Paid Search > Paid Search > Affiliate,0
+643,Display > Paid Search > Email > Paid Search,0
+644,Paid Search,0
+645,Organic Search > Paid Social > Paid Search,0
+646,Display > Paid Social > Paid Search,0
+647,Organic Search > Email > Direct > Display > Paid Search,0
+648,Display > Display > Paid Search,0
+649,Organic Search > Email > Direct,0
+650,Direct,0
+651,Paid Social > Paid Social > Paid Social > Email,0
+652,Paid Social > Display > Organic Search > Organic Search > Paid Search > Paid Social > Email,0
+653,Affiliate > Email > Display > Email > Organic Search,0
+654,Organic Search > Display > Email,0
+655,Paid Social > Organic Search > Display > Direct > Paid Search,0
+656,Display > Paid Social > Affiliate,0
+657,Organic Search > Paid Search > Paid Social > Affiliate > Affiliate > Paid Search > Affiliate > Direct,0
+658,Paid Social > Direct,0
+659,Paid Social > Paid Search > Paid Social,0
+660,Organic Search > Paid Social > Direct,0
+661,Paid Search,0
+662,Organic Search > Organic Search,0
+663,Organic Search > Email,0
+664,Paid Search,0
+665,Paid Social,0
+666,Display,0
+667,Direct,0
+668,Direct > Email,0
+669,Paid Search > Affiliate > Display > Paid Social > Display > Organic Search > Organic Search > Organic Search > Email,0
+670,Display > Display > Direct,0
+671,Display > Display > Display > Affiliate,1
+672,Paid Social > Direct,0
+673,Affiliate > Paid Search,0
+674,Display > Organic Search > Display,0
+675,Paid Search > Display > Paid Search > Paid Social > Organic Search,0
+676,Direct,0
+677,Email,0
+678,Affiliate > Display > Paid Search > Direct > Direct,0
+679,Paid Search,0
+680,Email > Email > Direct > Direct > Paid Social > Paid Search > Paid Search > Email > Email,0
+681,Email > Paid Social > Direct > Affiliate,0
+682,Paid Search > Paid Social,0
+683,Email,0
+684,Organic Search > Display > Display,0
+685,Display > Paid Search,0
+686,Display > Display,0
+687,Paid Search,0
+688,Paid Search,0
+689,Organic Search,0
+690,Paid Social > Direct,0
+691,Paid Search,0
+692,Paid Search > Affiliate,1
+693,Direct > Organic Search > Affiliate > Organic Search,0
+694,Affiliate,0
+695,Paid Social > Direct,0
+696,Paid Search,0
+697,Paid Search,0
+698,Organic Search > Paid Social,0
+699,Display > Display > Direct > Organic Search > Affiliate > Direct > Affiliate,0
+700,Organic Search > Display > Affiliate > Paid Search,0
+701,Display > Direct > Direct,0
+702,Affiliate > Email > Paid Social > Email > Email > Affiliate > Direct > Email,0
+703,Organic Search,0
+704,Paid Search > Organic Search > Email > Direct,0
+705,Organic Search,0
+706,Paid Social,0
+707,Paid Social > Direct,0
+708,Display > Paid Search > Affiliate,0
+709,Affiliate > Display > Organic Search,0
+710,Display,0
+711,Email > Email > Email > Paid Social > Paid Search,1
+712,Organic Search,0
+713,Paid Search,0
+714,Email,0
+715,Paid Social > Display > Paid Search > Direct > Affiliate > Email,0
+716,Affiliate,0
+717,Paid Search > Paid Search > Paid Social > Email,0
+718,Affiliate,0
+719,Email,0
+720,Paid Search,0
+721,Paid Search,0
+722,Email > Direct,0
+723,Paid Social > Display > Organic Search > Email,0
+724,Display > Paid Social > Paid Search > Paid Search > Display > Organic Search > Email > Organic Search,0
+725,Organic Search > Paid Search,0
+726,Paid Social > Email,0
+727,Display > Direct > Direct > Direct > Paid Search,1
+728,Affiliate > Affiliate > Direct,0
+729,Paid Social > Paid Search,0
+730,Display,0
+731,Organic Search > Paid Search,0
+732,Display > Display > Direct > Direct > Organic Search > Direct > Paid Search,0
+733,Direct,0
+734,Display > Affiliate,0
+735,Display,0
+736,Paid Social > Organic Search > Direct > Direct,1
+737,Paid Social > Email,0
+738,Display > Display > Organic Search,0
+739,Paid Social > Email,0
+740,Display > Display > Affiliate > Paid Search,0
+741,Paid Search > Direct > Paid Social > Email > Organic Search > Organic Search,0
+742,Paid Social > Affiliate,0
+743,Email > Organic Search,0
+744,Email > Organic Search,0
+745,Paid Social,1
+746,Paid Social > Email > Display > Email > Paid Search > Paid Search,0
+747,Display > Organic Search,0
+748,Paid Social > Paid Social > Paid Search > Display,0
+749,Display > Paid Search > Email > Paid Search > Affiliate > Direct,0
+750,Paid Search > Direct,0
+751,Direct,0
+752,Display > Display > Display > Organic Search,0
+753,Email > Paid Search,0
+754,Affiliate > Direct > Affiliate,0
+755,Organic Search > Direct,0
+756,Direct,0
+757,Display > Paid Social > Direct > Paid Social,0
+758,Direct > Display > Display > Direct > Paid Search > Organic Search > Affiliate,0
+759,Paid Social > Display > Email > Direct > Paid Search,0
+760,Display > Direct > Paid Search,0
+761,Paid Social > Direct,0
+762,Organic Search > Direct,1
+763,Display > Direct,1
+764,Display > Paid Social,0
+765,Display > Display > Organic Search > Affiliate,0
+766,Display > Email > Direct,1
+767,Display > Direct > Paid Search,0
+768,Direct > Affiliate > Email,0
+769,Organic Search,0
+770,Display > Paid Social > Display > Direct > Affiliate > Email > Paid Search > Direct,0
+771,Paid Social,0
+772,Paid Social > Affiliate > Display > Organic Search > Direct > Affiliate > Display > Organic Search,0
+773,Organic Search,0
+774,Email > Organic Search > Direct,0
+775,Paid Social > Paid Social > Display > Paid Social,0
+776,Direct,0
+777,Display > Paid Search > Email,0
+778,Affiliate,0
+779,Email,0
+780,Paid Social > Direct,0
+781,Paid Search,0
+782,Paid Search,0
+783,Paid Social > Display > Paid Social > Paid Social > Email > Paid Social,0
+784,Paid Social > Direct > Paid Search > Email > Paid Social > Email > Paid Search > Email,0
+785,Affiliate,0
+786,Display > Email > Organic Search,0
+787,Organic Search > Paid Social > Display,0
+788,Direct,0
+789,Direct,0
+790,Display > Direct > Paid Search > Paid Search,1
+791,Paid Search,0
+792,Paid Social,0
+793,Direct > Direct,0
+794,Display > Display > Affiliate > Paid Search,0
+795,Direct,0
+796,Display > Email,0
+797,Paid Search > Direct,0
+798,Organic Search,1
+799,Organic Search > Email > Direct,0
+800,Display > Email > Organic Search,0
+801,Paid Social > Email > Paid Search > Email,1
+802,Paid Social > Paid Social,0
+803,Paid Social > Organic Search,1
+804,Organic Search > Organic Search > Paid Social,0
+805,Affiliate > Direct,1
+806,Direct > Direct > Affiliate > Organic Search > Affiliate > Organic Search > Direct,0
+807,Display > Direct,0
+808,Paid Social > Paid Search > Display,0
+809,Display > Organic Search,0
+810,Direct > Display > Paid Search > Paid Search > Email > Affiliate > Email,0
+811,Paid Social > Email,0
+812,Paid Social > Direct > Email,0
+813,Paid Social > Paid Social,0
+814,Email > Direct,0
+815,Display > Organic Search,0
+816,Display > Direct,0
+817,Display > Paid Social > Organic Search,0
+818,Paid Social > Direct > Email,0
+819,Display > Organic Search > Email > Direct,0
+820,Paid Social > Paid Search > Email > Organic Search,0
+821,Paid Search > Direct,0
+822,Paid Social > Email > Organic Search > Paid Search,0
+823,Paid Social > Organic Search,0
+824,Paid Search > Direct,0
+825,Display > Affiliate > Display > Email > Direct > Direct,1
+826,Direct,0
+827,Paid Search > Organic Search > Email > Affiliate > Direct > Paid Search,0
+828,Display > Email > Display > Organic Search > Direct,0
+829,Email > Display > Direct > Email,0
+830,Organic Search > Display > Paid Social > Email,0
+831,Paid Search,0
+832,Paid Social > Affiliate,0
+833,Paid Search,0
+834,Paid Social > Paid Search,0
+835,Direct,0
+836,Organic Search > Display > Affiliate,0
+837,Organic Search > Direct,0
+838,Direct,0
+839,Organic Search > Display > Paid Search,0
+840,Direct > Email,1
+841,Display > Paid Social > Paid Search,0
+842,Affiliate > Paid Search > Paid Social,0
+843,Display > Display > Paid Search > Paid Social > Paid Search > Email,0
+844,Organic Search > Paid Search > Direct > Direct,0
+845,Direct,0
+846,Email,0
+847,Affiliate > Paid Search > Display > Paid Search > Email,0
+848,Paid Search > Display,0
+849,Display > Affiliate,0
+850,Organic Search > Organic Search > Email > Direct,0
+851,Organic Search > Paid Search,0
+852,Direct,0
+853,Organic Search > Direct,0
+854,Direct > Paid Search > Email,0
+855,Direct,0
+856,Display > Direct > Organic Search,0
+857,Email,0
+858,Paid Social > Email > Paid Social,0
+859,Email,0
+860,Paid Social > Display,0
+861,Display > Email,0
+862,Paid Search,0
+863,Paid Search,0
+864,Organic Search > Direct > Organic Search,0
+865,Display > Paid Search > Direct > Paid Search,0
+866,Organic Search > Paid Social,0
+867,Email,0
+868,Paid Social > Direct,0
+869,Email > Display > Paid Search,1
+870,Display > Affiliate,0
+871,Paid Search > Paid Social > Organic Search > Organic Search > Direct > Direct > Direct > Paid Search,1
+872,Display > Direct,0
+873,Direct,0
+874,Paid Social > Display > Organic Search > Affiliate > Email > Display > Paid Social,1
+875,Display > Paid Social > Display > Paid Social > Display > Paid Social > Affiliate > Organic Search > Direct > Email,0
+876,Paid Search,0
+877,Display > Paid Search > Paid Search,0
+878,Email,0
+879,Display > Display > Display > Email > Paid Social > Paid Social > Organic Search,1
+880,Display > Organic Search > Paid Search > Paid Social > Direct,0
+881,Affiliate,0
+882,Direct,0
+883,Direct,0
+884,Affiliate > Organic Search > Direct > Paid Search > Display > Paid Search,0
+885,Paid Social > Direct,0
+886,Display > Affiliate,0
+887,Paid Search > Paid Search > Direct > Email,1
+888,Paid Social > Email > Direct,0
+889,Organic Search > Paid Search > Direct > Affiliate,0
+890,Organic Search > Paid Social > Display > Affiliate,0
+891,Direct,0
+892,Organic Search > Paid Search > Affiliate,0
+893,Email > Email > Display,0
+894,Display > Paid Social > Affiliate,0
+895,Paid Search > Paid Search,0
+896,Email > Affiliate,0
+897,Paid Search > Paid Social > Email > Email > Paid Search > Paid Search,0
+898,Paid Search > Email > Direct > Direct > Email,0
+899,Display > Affiliate > Paid Social > Paid Search > Display > Display > Organic Search,0
+900,Organic Search,0
+901,Paid Social > Direct > Direct,0
+902,Paid Social > Email > Organic Search > Display > Direct,0
+903,Organic Search > Direct > Direct,0
+904,Direct > Organic Search,0
+905,Display > Direct,0
+906,Display > Display > Affiliate,0
+907,Organic Search > Display > Direct > Direct,0
+908,Paid Social > Direct > Paid Social > Display > Paid Search,0
+909,Paid Search > Affiliate,0
+910,Display > Affiliate,0
+911,Display > Display,0
+912,Organic Search > Paid Search > Display,1
+913,Direct,0
+914,Display > Organic Search > Paid Search,0
+915,Organic Search,0
+916,Direct > Affiliate,0
+917,Display > Email,0
+918,Direct,0
+919,Direct,0
+920,Email > Paid Social > Direct,0
+921,Display > Paid Search,0
+922,Organic Search > Paid Social > Display > Paid Search > Paid Social,0
+923,Email,0
+924,Organic Search > Affiliate,0
+925,Display > Affiliate > Direct,0
+926,Display > Direct > Paid Search > Direct,0
+927,Affiliate,0
+928,Paid Search,0
+929,Affiliate > Paid Search > Organic Search,0
+930,Paid Search > Paid Search,0
+931,Paid Search,0
+932,Direct,0
+933,Direct,0
+934,Display > Direct > Paid Search > Organic Search > Display > Email > Organic Search > Email > Paid Search,0
+935,Display > Paid Search > Paid Search,0
+936,Paid Search,0
+937,Display > Paid Search,0
+938,Paid Social > Affiliate > Organic Search,0
+939,Display > Paid Search > Affiliate > Affiliate > Email,0
+940,Display > Paid Search > Email,0
+941,Display > Direct,0
+942,Display > Email,0
+943,Email,0
+944,Email,0
+945,Direct > Paid Search > Paid Search,0
+946,Paid Search,0
+947,Email,0
+948,Paid Social > Display > Display > Affiliate > Paid Search,0
+949,Display > Paid Search > Affiliate,0
+950,Paid Social > Affiliate > Direct > Paid Search,0
+951,Email > Direct,0
+952,Display > Direct > Email > Paid Search,1
+953,Organic Search > Email > Direct,0
+954,Organic Search,0
+955,Email,0
+956,Display > Organic Search,0
+957,Paid Social,0
+958,Paid Search,0
+959,Organic Search > Paid Search > Paid Social,0
+960,Organic Search > Paid Social > Paid Search,0
+961,Affiliate,0
+962,Organic Search > Paid Search > Direct,0
+963,Organic Search > Paid Social > Direct > Affiliate,0
+964,Paid Social > Organic Search,0
+965,Email,0
+966,Paid Social > Paid Social > Direct,0
+967,Paid Search > Paid Search > Direct > Direct > Email > Email > Email,0
+968,Paid Social > Direct > Affiliate > Organic Search > Organic Search,0
+969,Paid Social > Paid Social > Display > Paid Social > Paid Search,0
+970,Paid Social > Email > Paid Search > Organic Search > Email > Email > Display > Email,0
+971,Paid Social > Paid Search > Email > Direct > Affiliate,0
+972,Paid Search > Paid Social,0
+973,Display > Email > Affiliate > Paid Social,0
+974,Paid Search > Paid Social > Direct,0
+975,Paid Social > Paid Social > Paid Search,0
+976,Paid Search > Display > Organic Search > Paid Search,1
+977,Direct,0
+978,Paid Social > Organic Search,0
+979,Display > Paid Social > Direct > Affiliate > Direct,0
+980,Organic Search,0
+981,Paid Social,0
+982,Paid Search,0
+983,Paid Social > Direct,0
+984,Organic Search > Direct > Paid Search,0
+985,Organic Search,0
+986,Paid Social > Display > Display > Display > Organic Search,0
+987,Paid Social > Organic Search > Paid Search > Direct,0
+988,Display > Direct,0
+989,Display > Organic Search > Affiliate,0
+990,Affiliate,0
+991,Paid Social > Paid Search,0
+992,Paid Social > Paid Search > Paid Social > Paid Social > Display,0
+993,Paid Search > Organic Search > Display > Affiliate > Direct,0
+994,Paid Search > Paid Search > Direct,0
+995,Paid Social > Email,0
+996,Organic Search > Display > Affiliate,0
+997,Organic Search > Affiliate > Paid Social > Direct,0
+998,Direct,0
+999,Organic Search > Organic Search,0
+1000,Display > Direct > Affiliate > Direct > Affiliate,0
+1001,Paid Social > Email > Display > Affiliate,0
+1002,Paid Social > Direct,1
+1003,Display > Paid Social > Paid Social > Email > Direct,0
+1004,Organic Search > Direct,0
+1005,Display > Email,0
+1006,Affiliate,0
+1007,Organic Search,0
+1008,Display > Paid Social > Affiliate > Paid Search,0
+1009,Organic Search > Display > Direct,0
+1010,Direct,0
+1011,Paid Social > Display > Paid Search,0
+1012,Display > Paid Search,0
+1013,Paid Social > Paid Search,0
+1014,Paid Search > Organic Search > Email > Display > Paid Social > Direct,0
+1015,Affiliate > Direct > Paid Search,0
+1016,Paid Social > Email > Display,0
+1017,Paid Social > Paid Search > Affiliate,0
+1018,Organic Search > Direct > Direct > Email,0
+1019,Paid Social > Affiliate,0
+1020,Direct,0
+1021,Paid Social > Direct > Paid Search > Direct > Email > Direct,0
+1022,Direct,0
+1023,Paid Social > Paid Social > Affiliate,0
+1024,Paid Social > Organic Search,0
+1025,Display > Email,0
+1026,Direct,0
+1027,Organic Search > Paid Social > Organic Search,0
+1028,Direct,0
+1029,Organic Search > Display > Affiliate > Direct,0
+1030,Paid Social > Organic Search > Email,0
+1031,Organic Search > Direct > Paid Social,0
+1032,Paid Search,0
+1033,Display > Display > Display > Display > Direct > Organic Search > Paid Search > Affiliate,1
+1034,Affiliate,0
+1035,Direct,0
+1036,Paid Social > Email,0
+1037,Paid Social > Display > Paid Social > Organic Search > Paid Search,0
+1038,Paid Social > Paid Social > Display,0
+1039,Affiliate > Email,0
+1040,Paid Social > Paid Search > Affiliate > Direct,0
+1041,Affiliate,0
+1042,Display > Paid Search,0
+1043,Direct,0
+1044,Display > Paid Search,1
+1045,Paid Social > Display > Display > Paid Search > Display > Affiliate,0
+1046,Display > Affiliate > Paid Search > Affiliate,1
+1047,Affiliate,0
+1048,Direct,0
+1049,Organic Search > Direct > Paid Search > Organic Search > Paid Search,0
+1050,Direct,0
+1051,Email > Direct > Paid Search > Paid Search > Email,0
+1052,Paid Search > Email,0
+1053,Display > Display,0
+1054,Organic Search > Direct > Organic Search,0
+1055,Display > Email,0
+1056,Paid Search > Paid Social > Affiliate,0
+1057,Paid Search > Paid Search > Organic Search > Email > Paid Search,1
+1058,Paid Search,0
+1059,Direct,0
+1060,Display > Display > Affiliate > Display > Paid Search,0
+1061,Organic Search > Email,0
+1062,Paid Search > Affiliate,0
+1063,Paid Social > Direct,0
+1064,Direct,0
+1065,Paid Social > Organic Search > Email > Direct > Paid Search > Direct > Paid Search,0
+1066,Display > Email > Email > Paid Search,0
+1067,Email,0
+1068,Organic Search > Paid Search,0
+1069,Display > Display > Direct,0
+1070,Organic Search > Paid Search,0
+1071,Display > Direct,0
+1072,Organic Search,0
+1073,Display > Email,0
+1074,Paid Social > Paid Search > Paid Social > Paid Search > Paid Social > Affiliate,0
+1075,Organic Search,0
+1076,Paid Social > Paid Social > Affiliate,0
+1077,Direct,0
+1078,Display > Display > Paid Search > Paid Social,0
+1079,Paid Social > Direct > Organic Search,0
+1080,Display > Direct,0
+1081,Paid Search > Paid Search > Email > Display > Affiliate > Email,0
+1082,Display > Affiliate > Email > Display > Display > Email > Organic Search > Display > Organic Search,0
+1083,Paid Search > Paid Social > Email,1
+1084,Display > Paid Social > Email,0
+1085,Organic Search > Email,0
+1086,Direct,0
+1087,Organic Search > Paid Search,0
+1088,Paid Social > Email > Paid Search > Display > Affiliate,0
+1089,Display > Display,0
+1090,Organic Search > Direct > Paid Search > Paid Social > Organic Search > Email > Direct > Email,1
+1091,Display > Paid Social > Direct > Paid Search > Display > Email,0
+1092,Paid Social > Direct,0
+1093,Display > Paid Search > Direct > Email,0
+1094,Paid Social > Direct > Paid Search,0
+1095,Display > Organic Search > Display > Display > Paid Social > Paid Search > Paid Social > Organic Search > Paid Search > Direct,0
+1096,Organic Search > Affiliate,0
+1097,Organic Search,0
+1098,Organic Search,0
+1099,Display > Email > Direct,0
+1100,Organic Search > Affiliate > Affiliate > Organic Search > Email,1
+1101,Paid Social > Paid Search,0
+1102,Display > Display > Email > Organic Search > Affiliate > Direct > Paid Search > Paid Search > Paid Search > Paid Search,0
+1103,Organic Search > Display > Paid Search > Paid Search,0
+1104,Paid Social > Paid Social > Paid Search > Organic Search > Organic Search > Email > Organic Search > Paid Search,1
+1105,Affiliate,0
+1106,Paid Search > Organic Search,1
+1107,Paid Social > Affiliate > Paid Search > Organic Search > Organic Search > Email,0
+1108,Email,0
+1109,Paid Social > Email,0
+1110,Paid Social > Direct,1
+1111,Paid Social,0
+1112,Display > Paid Search > Affiliate > Direct,0
+1113,Display > Display > Organic Search > Organic Search > Direct > Paid Search,0
+1114,Paid Search > Organic Search > Display > Affiliate,0
+1115,Display > Direct,0
+1116,Paid Social > Email > Paid Search > Paid Search,0
+1117,Paid Social,0
+1118,Paid Search > Paid Search,0
+1119,Direct,0
+1120,Organic Search > Paid Social > Organic Search > Paid Social,0
+1121,Paid Search > Organic Search,1
+1122,Paid Social > Paid Social > Organic Search > Display > Paid Search,1
+1123,Display > Display,1
+1124,Paid Social > Paid Search,0
+1125,Display > Paid Social > Paid Social > Email > Direct > Paid Search,0
+1126,Affiliate,0
+1127,Display > Email,0
+1128,Affiliate,0
+1129,Paid Search,0
+1130,Display > Paid Search > Paid Social > Email,0
+1131,Email,0
+1132,Email > Organic Search > Direct,0
+1133,Display > Organic Search,0
+1134,Email,0
+1135,Organic Search > Display > Paid Social > Email > Affiliate,0
+1136,Paid Search,0
+1137,Paid Social,0
+1138,Paid Search > Paid Search,0
+1139,Organic Search,0
+1140,Paid Social > Email,0
+1141,Display > Organic Search > Paid Search > Organic Search,0
+1142,Paid Social > Paid Social > Paid Social > Display > Paid Search > Affiliate,0
+1143,Paid Social,0
+1144,Paid Social > Display > Direct > Paid Search > Paid Search > Organic Search > Paid Search > Direct > Direct,0
+1145,Affiliate > Organic Search > Display,0
+1146,Display > Affiliate,0
+1147,Display > Paid Search,0
+1148,Display > Email,0
+1149,Direct,0
+1150,Organic Search > Paid Search > Direct > Email > Direct > Paid Search,0
+1151,Organic Search,0
+1152,Paid Social > Paid Search > Email,0
+1153,Paid Search > Organic Search > Direct > Email > Affiliate,0
+1154,Organic Search > Email,0
+1155,Paid Social > Email,0
+1156,Paid Social > Paid Search > Direct,0
+1157,Organic Search > Organic Search > Paid Social > Affiliate > Paid Search > Paid Search > Paid Social,1
+1158,Paid Social > Direct,0
+1159,Organic Search,0
+1160,Display > Paid Social > Paid Social > Direct,0
+1161,Direct,0
+1162,Paid Search,0
+1163,Display > Direct > Direct,0
+1164,Email > Paid Search,1
+1165,Paid Search,0
+1166,Paid Search > Paid Search,0
+1167,Display > Organic Search > Paid Social > Affiliate > Paid Search > Paid Social > Email > Organic Search > Paid Search,0
+1168,Direct,0
+1169,Organic Search > Paid Search > Paid Social > Direct > Direct > Organic Search > Direct > Paid Social > Paid Search > Paid Search > Email,0
+1170,Display > Paid Search,0
+1171,Display > Email > Paid Social > Paid Search,0
+1172,Paid Social > Paid Search > Paid Search,0
+1173,Direct,0
+1174,Direct,0
+1175,Display > Direct,0
+1176,Paid Search > Paid Social > Paid Social > Affiliate > Paid Search > Organic Search > Email,1
+1177,Direct,0
+1178,Organic Search > Email > Organic Search,1
+1179,Paid Search > Paid Social > Paid Search,0
+1180,Direct,0
+1181,Display > Affiliate,0
+1182,Paid Social > Paid Social > Paid Search > Direct > Direct > Paid Search,0
+1183,Display > Paid Social > Affiliate > Organic Search,0
+1184,Display > Direct > Organic Search > Paid Social > Paid Social > Paid Search > Paid Search > Direct > Paid Search > Direct,1
+1185,Display > Paid Social > Paid Search > Affiliate > Affiliate,0
+1186,Paid Social > Paid Social > Display > Paid Search > Direct,0
+1187,Paid Search,0
+1188,Direct > Email > Affiliate,0
+1189,Paid Social > Affiliate,0
+1190,Paid Social > Direct,0
+1191,Paid Search > Organic Search > Paid Social > Display,0
+1192,Paid Social > Paid Social > Paid Social > Paid Social > Affiliate > Paid Search > Direct > Direct > Paid Search > Email,0
+1193,Paid Search,0
+1194,Paid Social > Paid Search > Display,1
+1195,Organic Search > Direct > Email > Direct,0
+1196,Display > Paid Social > Affiliate > Affiliate > Organic Search,0
+1197,Paid Social,0
+1198,Affiliate > Affiliate,0
+1199,Paid Search,0
+1200,Paid Social > Paid Search,0
+1201,Display > Direct > Organic Search > Email,0
+1202,Display > Display > Email > Display > Paid Search > Paid Search > Organic Search > Paid Search > Affiliate > Email,1
+1203,Paid Social > Email > Paid Social > Organic Search,0
+1204,Email > Email,0
+1205,Organic Search > Paid Social > Paid Social,0
+1206,Organic Search > Paid Social > Affiliate > Email,0
+1207,Paid Social > Paid Search,0
+1208,Paid Search > Paid Search,0
+1209,Display > Paid Search,0
+1210,Paid Social > Email > Email,0
+1211,Display > Paid Social > Direct > Direct,0
+1212,Paid Social > Affiliate > Display,0
+1213,Direct,0
+1214,Display > Organic Search > Affiliate,0
+1215,Direct,0
+1216,Affiliate,0
+1217,Paid Search > Paid Social > Paid Social > Affiliate,0
+1218,Paid Search,0
+1219,Affiliate > Email > Paid Search > Paid Search,0
+1220,Direct > Direct > Affiliate > Paid Search,0
+1221,Organic Search > Direct,0
+1222,Paid Search,0
+1223,Direct,0
+1224,Display > Organic Search > Email,0
+1225,Organic Search,0
+1226,Direct,0
+1227,Organic Search,0
+1228,Display > Direct,0
+1229,Affiliate > Affiliate > Direct,0
+1230,Paid Search > Direct > Paid Social > Paid Social > Direct > Direct,0
+1231,Affiliate,0
+1232,Display > Display > Email,0
+1233,Display > Affiliate,0
+1234,Display > Paid Search > Affiliate,1
+1235,Paid Search > Email,0
+1236,Direct > Email,0
+1237,Email,0
+1238,Display > Direct,0
+1239,Direct > Affiliate > Paid Search,0
+1240,Organic Search > Display > Email,0
+1241,Direct,0
+1242,Organic Search,0
+1243,Display > Direct > Email,0
+1244,Paid Social > Paid Search,0
+1245,Email > Direct > Direct > Email,0
+1246,Display,0
+1247,Organic Search > Paid Social,1
+1248,Paid Social > Organic Search,0
+1249,Display > Organic Search > Paid Search,1
+1250,Paid Social > Email,0
+1251,Paid Social > Direct,0
+1252,Paid Search > Display > Paid Search > Display > Email,0
+1253,Paid Social > Display > Paid Social > Paid Search > Direct,1
+1254,Organic Search > Direct > Direct > Affiliate,1
+1255,Display > Direct > Paid Social > Email,0
+1256,Paid Social > Organic Search > Paid Search > Paid Social > Direct > Organic Search > Paid Search > Direct > Email > Paid Search,0
+1257,Direct,0
+1258,Direct,0
+1259,Organic Search > Direct,0
+1260,Display > Paid Social > Paid Social > Paid Search > Organic Search > Paid Search > Paid Social > Email > Affiliate > Organic Search,0
+1261,Display > Direct,0
+1262,Display > Paid Social > Direct > Direct > Direct > Display,0
+1263,Organic Search > Affiliate > Paid Social > Organic Search > Paid Search > Paid Social > Email,0
+1264,Display > Paid Social > Paid Search > Email,0
+1265,Organic Search > Paid Search,0
+1266,Display > Email > Paid Search > Paid Search,0
+1267,Organic Search > Affiliate > Direct,0
+1268,Organic Search > Direct,0
+1269,Email,0
+1270,Affiliate,0
+1271,Organic Search,0
+1272,Email > Affiliate,0
+1273,Paid Search,1
+1274,Paid Social > Organic Search,0
+1275,Display > Paid Search > Display,1
+1276,Paid Search > Affiliate > Direct,0
+1277,Email > Direct > Direct,0
+1278,Direct > Display > Paid Social > Direct > Email > Paid Search,0
+1279,Organic Search > Display,0
+1280,Organic Search > Display,0
+1281,Paid Social > Paid Search > Direct > Affiliate > Paid Social,0
+1282,Organic Search > Display > Email > Organic Search > Email,0
+1283,Organic Search > Direct,0
+1284,Paid Search > Email,0
+1285,Paid Search,0
+1286,Direct,0
+1287,Paid Social > Paid Search > Organic Search > Display,0
+1288,Affiliate,0
+1289,Paid Social > Affiliate > Display > Paid Search > Direct,0
+1290,Paid Social > Direct,0
+1291,Paid Search,0
+1292,Email,0
+1293,Direct > Direct,0
+1294,Display > Display > Organic Search > Display > Display > Paid Search > Direct > Direct > Paid Search,0
+1295,Direct > Display > Affiliate,0
+1296,Direct > Display > Email,0
+1297,Paid Social > Email,0
+1298,Paid Social > Organic Search,0
+1299,Paid Search,0
+1300,Paid Search > Affiliate > Paid Search,1
+1301,Affiliate,0
+1302,Affiliate,0
+1303,Display > Organic Search > Display > Paid Social > Direct > Direct > Direct,1
+1304,Direct > Affiliate > Paid Search,0
+1305,Display > Organic Search > Email > Affiliate > Direct,0
+1306,Paid Search,0
+1307,Organic Search > Direct,0
+1308,Email > Affiliate > Affiliate,0
+1309,Display,0
+1310,Display > Email,0
+1311,Display > Direct > Affiliate > Organic Search > Organic Search > Organic Search > Email > Paid Search,0
+1312,Paid Search,0
+1313,Direct > Affiliate,0
+1314,Email > Direct,1
+1315,Direct,0
+1316,Paid Social > Organic Search,0
+1317,Display > Paid Social > Affiliate,0
+1318,Paid Social > Paid Search > Display > Organic Search,1
+1319,Paid Search,0
+1320,Display > Direct > Affiliate,0
+1321,Email,0
+1322,Paid Social > Affiliate,1
+1323,Display > Paid Social > Organic Search > Paid Search,0
+1324,Direct,0
+1325,Paid Social > Display > Paid Search,0
+1326,Paid Search > Affiliate > Organic Search > Paid Social,0
+1327,Display > Paid Search > Affiliate > Organic Search > Paid Social > Paid Social > Paid Search,0
+1328,Display > Affiliate,0
+1329,Organic Search > Paid Search > Direct > Direct > Paid Search,0
+1330,Affiliate,0
+1331,Email,0
+1332,Paid Social > Organic Search,0
+1333,Display,0
+1334,Paid Social > Organic Search > Paid Search,0
+1335,Display > Paid Social > Paid Search,1
+1336,Paid Social > Display > Email > Paid Social > Email > Direct,0
+1337,Display,0
+1338,Direct,0
+1339,Display > Organic Search,0
+1340,Email > Paid Social > Email > Affiliate,0
+1341,Paid Search > Direct > Affiliate,0
+1342,Affiliate,0
+1343,Display > Paid Social > Paid Social,0
+1344,Direct > Paid Social,0
+1345,Organic Search,0
+1346,Organic Search,0
+1347,Paid Social > Display > Direct > Paid Social > Affiliate > Paid Social > Paid Search > Paid Social,0
+1348,Paid Social > Paid Social > Affiliate > Affiliate,0
+1349,Display > Paid Search,0
+1350,Paid Search,0
+1351,Direct > Paid Social > Affiliate,0
+1352,Paid Social > Email,0
+1353,Direct,0
+1354,Display > Organic Search > Paid Search,0
+1355,Display > Email > Paid Social,0
+1356,Affiliate,0
+1357,Display > Email > Paid Social > Affiliate > Email,0
+1358,Paid Social > Paid Social > Direct,0
+1359,Paid Search > Email,0
+1360,Display > Display > Paid Search > Direct > Paid Search > Affiliate > Paid Search > Paid Social > Direct > Display,0
+1361,Email,0
+1362,Affiliate,0
+1363,Organic Search > Paid Search,0
+1364,Paid Social > Direct > Direct,0
+1365,Paid Social > Paid Search,0
+1366,Display > Direct > Direct,0
+1367,Paid Social > Paid Search > Paid Search,0
+1368,Paid Search > Display > Direct,0
+1369,Affiliate,0
+1370,Paid Social > Paid Social > Direct,0
+1371,Email > Direct > Direct > Direct > Paid Search,0
+1372,Paid Social > Paid Social > Paid Search > Affiliate,0
+1373,Display > Paid Social > Direct,0
+1374,Email > Affiliate > Display > Paid Search > Paid Search > Email,0
+1375,Display > Affiliate > Paid Social > Paid Search > Direct > Affiliate > Email > Paid Search > Paid Search,0
+1376,Display > Paid Social > Display,0
+1377,Organic Search,0
+1378,Paid Search,0
+1379,Paid Social > Paid Search > Affiliate > Organic Search,0
+1380,Organic Search > Paid Search,0
+1381,Paid Social > Direct > Email,0
+1382,Paid Social > Paid Social,0
+1383,Email,0
+1384,Email,0
+1385,Paid Social > Direct,0
+1386,Paid Social > Paid Search,0
+1387,Organic Search > Affiliate,0
+1388,Organic Search,0
+1389,Affiliate > Paid Search,0
+1390,Paid Search,0
+1391,Direct,0
+1392,Paid Social > Direct > Direct,0
+1393,Paid Social > Display > Paid Search,1
+1394,Display > Organic Search > Paid Search > Email,0
+1395,Paid Social > Paid Search,0
+1396,Direct,0
+1397,Display > Email,0
+1398,Organic Search > Affiliate > Email,0
+1399,Paid Social > Display > Organic Search > Paid Social > Affiliate,0
+1400,Display > Paid Social,1
+1401,Direct > Affiliate > Direct > Paid Social > Paid Social > Direct,0
+1402,Organic Search > Paid Search,1
+1403,Paid Search > Organic Search > Display > Email,0
+1404,Email > Direct,0
+1405,Display > Direct,0
+1406,Paid Social > Paid Social > Affiliate,0
+1407,Organic Search > Direct > Direct,0
+1408,Display > Email,0
+1409,Organic Search > Affiliate > Email,0
+1410,Paid Social > Paid Search > Display,0
+1411,Paid Search,0
+1412,Affiliate,0
+1413,Organic Search,0
+1414,Paid Search > Paid Social > Organic Search > Paid Search,0
+1415,Display > Email,0
+1416,Paid Search,0
+1417,Affiliate,0
+1418,Direct,0
+1419,Affiliate > Paid Search > Paid Social,0
+1420,Direct,0
+1421,Email > Email,0
+1422,Affiliate > Paid Search,0
+1423,Paid Social > Affiliate > Organic Search,0
+1424,Affiliate > Email > Paid Social > Paid Search,0
+1425,Organic Search > Organic Search > Organic Search > Affiliate > Display,0
+1426,Organic Search > Direct > Display > Email > Direct > Paid Search > Paid Search,0
+1427,Display > Direct > Organic Search,0
+1428,Email > Paid Social > Email,0
+1429,Display > Paid Social > Affiliate,1
+1430,Display > Direct,0
+1431,Display > Paid Search,0
+1432,Email > Affiliate > Paid Social > Email,0
+1433,Paid Search > Affiliate > Paid Search > Direct > Organic Search,0
+1434,Display > Email,0
+1435,Paid Search,0
+1436,Organic Search > Email,0
+1437,Organic Search > Organic Search > Email > Organic Search,0
+1438,Paid Social > Paid Search,0
+1439,Paid Social > Affiliate > Direct,0
+1440,Display > Direct > Email > Paid Search,0
+1441,Direct > Paid Search,1
+1442,Paid Search > Paid Search > Email > Direct,0
+1443,Affiliate > Direct,0
+1444,Organic Search > Paid Search > Paid Social,0
+1445,Email,0
+1446,Email,0
+1447,Email > Email,0
+1448,Affiliate > Email > Email > Direct > Organic Search > Organic Search,0
+1449,Paid Social > Affiliate,1
+1450,Display > Paid Search,0
+1451,Display > Display > Paid Search > Organic Search,0
+1452,Direct,0
+1453,Paid Social > Display > Direct > Organic Search,0
+1454,Email > Paid Social > Organic Search,0
+1455,Paid Social > Direct,0
+1456,Display > Direct > Organic Search,0
+1457,Paid Search > Paid Social > Email > Affiliate,0
+1458,Paid Social > Paid Search,0
+1459,Paid Social > Direct > Organic Search,0
+1460,Affiliate,0
+1461,Paid Search,0
+1462,Display > Paid Search > Email > Direct > Direct,0
+1463,Organic Search > Direct,0
+1464,Paid Social > Direct > Organic Search,0
+1465,Display > Direct > Paid Search > Display > Paid Search > Display > Paid Search > Organic Search > Paid Search,0
+1466,Email > Organic Search > Paid Search > Organic Search > Affiliate > Display > Paid Search > Organic Search > Paid Social > Email,1
+1467,Direct > Affiliate > Direct,0
+1468,Organic Search > Email,0
+1469,Paid Social > Affiliate,0
+1470,Affiliate > Affiliate,0
+1471,Affiliate > Affiliate > Direct > Paid Search > Paid Search,0
+1472,Paid Social > Direct,0
+1473,Paid Social,0
+1474,Paid Social > Affiliate,0
+1475,Organic Search > Organic Search,0
+1476,Email,0
+1477,Direct,0
+1478,Affiliate,0
+1479,Display > Display > Paid Social > Email > Paid Search > Display > Organic Search > Direct,0
+1480,Paid Social > Paid Search,0
+1481,Direct > Paid Search > Direct,0
+1482,Direct,0
+1483,Paid Social > Paid Search,0
+1484,Paid Social,0
+1485,Direct > Email,0
+1486,Email,0
+1487,Paid Social,0
+1488,Paid Search > Display > Paid Social > Display > Email > Organic Search,0
+1489,Paid Social > Display > Display > Display > Direct > Affiliate,0
+1490,Affiliate > Direct > Email,0
+1491,Display > Organic Search,0
+1492,Direct,0
+1493,Paid Social > Paid Social > Direct > Paid Social > Organic Search > Display > Affiliate > Display > Paid Search,0
+1494,Email,1
+1495,Organic Search,0
+1496,Display > Affiliate > Affiliate,0
+1497,Paid Social > Display > Affiliate,0
+1498,Paid Search,0
+1499,Direct,0
+1500,Email,0
+1501,Paid Search,0
+1502,Paid Social > Affiliate > Paid Search,0
+1503,Paid Social > Direct,0
+1504,Display > Paid Social > Paid Search,0
+1505,Direct,0
+1506,Paid Social > Email > Email > Organic Search > Paid Search > Email > Direct > Paid Search > Display > Organic Search,0
+1507,Email > Direct > Paid Social > Paid Search > Email > Organic Search,0
+1508,Display > Paid Search > Email,1
+1509,Direct,0
+1510,Paid Search > Paid Social,0
+1511,Email > Paid Search > Paid Search,0
+1512,Display > Organic Search > Paid Search,0
+1513,Organic Search,0
+1514,Display > Organic Search > Direct > Direct,0
+1515,Direct > Direct,0
+1516,Paid Search > Paid Social > Direct > Affiliate > Paid Search,0
+1517,Display > Affiliate,0
+1518,Affiliate > Display > Direct,0
+1519,Paid Search > Direct,0
+1520,Paid Search > Direct > Affiliate,0
+1521,Paid Social > Organic Search,0
+1522,Paid Social > Paid Search,0
+1523,Paid Social > Paid Search > Display > Email > Display > Paid Search,0
+1524,Paid Social,0
+1525,Email > Affiliate > Email > Direct,0
+1526,Paid Social > Paid Search,0
+1527,Paid Social > Paid Social > Paid Social > Paid Social > Display > Affiliate > Display > Direct > Affiliate,0
+1528,Paid Social > Affiliate,0
+1529,Display > Direct > Paid Social > Affiliate > Display > Paid Search,0
+1530,Organic Search,1
+1531,Paid Social > Affiliate > Direct > Email,0
+1532,Paid Social > Display > Direct,0
+1533,Display > Display,0
+1534,Direct > Direct > Direct,0
+1535,Paid Social > Paid Social > Paid Search > Display > Paid Search > Paid Social > Email,0
+1536,Paid Social > Paid Social > Direct,0
+1537,Organic Search > Paid Social > Affiliate,0
+1538,Display > Paid Social > Paid Search,0
+1539,Direct,0
+1540,Email,0
+1541,Direct > Direct,0
+1542,Direct > Affiliate,0
+1543,Display > Organic Search > Direct,0
+1544,Paid Search,0
+1545,Paid Search,0
+1546,Paid Search > Email,0
+1547,Paid Search,0
+1548,Display > Direct,0
+1549,Organic Search > Affiliate > Paid Search,0
+1550,Paid Social > Paid Search > Organic Search > Email,0
+1551,Paid Social > Organic Search > Organic Search,1
+1552,Organic Search > Display > Email,0
+1553,Email,0
+1554,Display > Paid Search > Paid Search,0
+1555,Paid Social > Paid Search > Email > Paid Social > Email,0
+1556,Display > Display > Paid Social > Display > Paid Social > Paid Social > Paid Social > Email > Paid Search > Email,0
+1557,Paid Social,0
+1558,Display > Email,0
+1559,Paid Search,0
+1560,Direct,0
+1561,Email > Email > Email,0
+1562,Organic Search,0
+1563,Paid Social > Paid Search > Direct > Direct,0
+1564,Organic Search > Paid Search > Affiliate,0
+1565,Affiliate,0
+1566,Direct > Direct,0
+1567,Affiliate > Display,0
+1568,Direct,0
+1569,Display > Affiliate,0
+1570,Display,0
+1571,Paid Social > Direct,0
+1572,Display > Organic Search > Paid Social > Email,0
+1573,Email,0
+1574,Display > Email,0
+1575,Paid Social > Paid Social > Email > Direct > Paid Social > Paid Search,0
+1576,Paid Search,0
+1577,Direct,0
+1578,Direct,0
+1579,Paid Social > Direct,0
+1580,Display > Paid Social > Email,0
+1581,Paid Search,0
+1582,Direct,0
+1583,Affiliate > Email > Organic Search > Paid Search > Organic Search > Email > Paid Search > Paid Social,0
+1584,Organic Search > Display,0
+1585,Direct > Paid Search > Direct > Email,0
+1586,Direct,0
+1587,Direct,0
+1588,Display > Email,0
+1589,Display > Direct,0
+1590,Display > Paid Search > Paid Search,0
+1591,Display > Email,0
+1592,Direct,0
+1593,Display > Email,0
+1594,Paid Social > Direct > Affiliate,0
+1595,Paid Search > Organic Search > Display > Paid Social > Paid Search > Paid Search > Paid Search > Display > Paid Search > Paid Search,0
+1596,Display > Direct,0
+1597,Direct > Email,0
+1598,Paid Search,0
+1599,Display > Organic Search,0
+1600,Direct,0
+1601,Display > Email,0
+1602,Affiliate,0
+1603,Paid Social > Paid Search,0
+1604,Paid Search > Paid Search,1
+1605,Paid Social > Direct > Paid Search,0
+1606,Display > Paid Social > Organic Search > Display > Email > Affiliate,0
+1607,Organic Search > Display > Email > Direct > Paid Search,1
+1608,Organic Search > Paid Social > Affiliate,0
+1609,Organic Search > Direct,0
+1610,Organic Search > Email > Paid Search,0
+1611,Email,0
+1612,Display > Paid Social,0
+1613,Paid Search > Email,0
+1614,Organic Search > Organic Search > Direct > Direct,0
+1615,Paid Search > Email,0
+1616,Organic Search > Direct,1
+1617,Organic Search > Display > Email,0
+1618,Organic Search > Email,0
+1619,Display > Affiliate > Affiliate > Direct,0
+1620,Paid Social > Display > Affiliate > Affiliate > Direct,0
+1621,Organic Search > Direct,0
+1622,Display > Email,0
+1623,Paid Search > Paid Search > Email > Paid Search > Direct > Direct > Direct > Email,0
+1624,Display > Direct > Paid Search > Email,0
+1625,Display > Direct > Affiliate,0
+1626,Email > Paid Search,1
+1627,Email > Email,0
+1628,Direct > Paid Search,0
+1629,Paid Search > Direct > Email,0
+1630,Organic Search,0
+1631,Paid Social > Direct,0
+1632,Paid Social > Direct,0
+1633,Display > Paid Search > Display,0
+1634,Display > Paid Search,0
+1635,Display > Paid Search > Affiliate > Email,0
+1636,Paid Search,0
+1637,Direct,0
+1638,Email > Display > Email > Organic Search > Email > Affiliate,0
+1639,Email,0
+1640,Organic Search > Direct,0
+1641,Paid Social > Direct,0
+1642,Paid Social > Direct,0
+1643,Display > Affiliate,0
+1644,Display > Direct > Affiliate,0
+1645,Display > Paid Search,0
+1646,Display > Paid Search > Paid Social > Paid Social > Affiliate > Paid Social > Affiliate,1
+1647,Direct,0
+1648,Affiliate,0
+1649,Paid Search,0
+1650,Paid Social > Display,0
+1651,Display > Paid Search > Affiliate > Paid Search > Email,0
+1652,Paid Search > Email,0
+1653,Paid Search > Paid Search,0
+1654,Organic Search,0
+1655,Email,0
+1656,Paid Social > Direct > Paid Search,0
+1657,Organic Search,0
+1658,Display > Display > Organic Search > Paid Social > Paid Search,0
+1659,Display > Paid Search > Display > Paid Search > Direct > Email > Direct,0
+1660,Display > Affiliate,0
+1661,Email,0
+1662,Affiliate,0
+1663,Display > Display > Affiliate,1
+1664,Paid Social > Paid Search,0
+1665,Paid Search,0
+1666,Paid Social,0
+1667,Paid Search > Affiliate > Paid Social > Paid Search > Organic Search,0
+1668,Organic Search > Direct > Paid Social,0
+1669,Organic Search,0
+1670,Organic Search > Paid Search > Direct,0
+1671,Organic Search,0
+1672,Paid Social > Paid Social > Paid Social > Email,0
+1673,Paid Social > Organic Search > Organic Search > Direct,0
+1674,Paid Search,0
+1675,Affiliate,0
+1676,Organic Search > Paid Search,0
+1677,Display > Email > Organic Search,0
+1678,Paid Social > Direct,0
+1679,Display > Paid Search,0
+1680,Direct,0
+1681,Paid Search,0
+1682,Display,0
+1683,Direct > Direct > Direct,0
+1684,Organic Search > Email > Direct,0
+1685,Organic Search > Email,0
+1686,Paid Social > Display > Organic Search > Direct > Direct > Display,1
+1687,Organic Search,0
+1688,Display > Display > Organic Search > Direct > Paid Search,0
+1689,Display > Paid Social > Paid Social > Paid Social > Email > Display,0
+1690,Organic Search > Paid Search,0
+1691,Paid Search > Direct > Display > Paid Search,0
+1692,Direct > Email > Organic Search,1
+1693,Paid Search,0
+1694,Direct,0
+1695,Paid Social > Direct,0
+1696,Email > Paid Search,0
+1697,Paid Social > Direct > Paid Search,0
+1698,Paid Search,0
+1699,Paid Search,0
+1700,Paid Social > Direct > Affiliate > Email,0
+1701,Display > Affiliate,0
+1702,Display > Paid Search,0
+1703,Email,0
+1704,Display > Direct,0
+1705,Direct,0
+1706,Paid Social > Direct > Direct > Display,0
+1707,Display,0
+1708,Paid Social > Email > Organic Search > Paid Social,0
+1709,Display > Affiliate > Paid Search,0
+1710,Organic Search,0
+1711,Display > Display > Email > Paid Social > Direct,0
+1712,Display > Paid Social > Paid Search > Organic Search > Paid Social,1
+1713,Organic Search,0
+1714,Paid Social,0
+1715,Affiliate,0
+1716,Display > Paid Search,0
+1717,Paid Social > Organic Search,0
+1718,Organic Search > Paid Social > Email,0
+1719,Organic Search > Affiliate > Organic Search > Paid Search > Direct > Email > Paid Social > Email,0
+1720,Paid Social > Organic Search > Direct,0
+1721,Paid Social > Organic Search > Direct,0
+1722,Paid Social > Display > Organic Search > Paid Social > Paid Social > Paid Social > Direct,0
+1723,Affiliate,0
+1724,Display > Display > Paid Social > Organic Search > Display > Email,0
+1725,Affiliate > Direct,0
+1726,Display > Email > Email,0
+1727,Display > Email > Email,0
+1728,Paid Social > Paid Search > Direct > Direct > Paid Social,0
+1729,Paid Social,0
+1730,Display > Paid Social,1
+1731,Paid Social > Direct,0
+1732,Affiliate > Organic Search > Direct > Display,0
+1733,Affiliate > Paid Search,1
+1734,Organic Search > Display > Affiliate > Email,0
+1735,Display > Organic Search,0
+1736,Organic Search > Direct > Paid Social,0
+1737,Paid Search > Affiliate,0
+1738,Paid Social > Direct,0
+1739,Email > Paid Search > Organic Search,0
+1740,Paid Social > Display > Email > Email,1
+1741,Organic Search > Direct > Organic Search > Paid Social,0
+1742,Display > Email > Direct > Direct,1
+1743,Paid Search,0
+1744,Paid Search,0
+1745,Display > Display > Paid Social > Affiliate > Affiliate,0
+1746,Paid Social > Email,0
+1747,Paid Social > Display > Direct,0
+1748,Direct > Paid Social > Email,0
+1749,Display > Display > Paid Search > Display,0
+1750,Paid Social > Paid Search > Email > Direct,0
+1751,Paid Social > Paid Search,0
+1752,Paid Social > Paid Search,0
+1753,Email > Display,0
+1754,Display > Display > Paid Search,0
+1755,Paid Social > Paid Social > Display > Organic Search > Email,0
+1756,Paid Social > Paid Social > Paid Search > Paid Search > Direct > Affiliate,0
+1757,Paid Search,0
+1758,Paid Social > Paid Social > Paid Search,0
+1759,Paid Search,0
+1760,Display > Email,0
+1761,Display > Direct,1
+1762,Affiliate > Direct,0
+1763,Display > Direct,0
+1764,Direct > Paid Search > Direct,0
+1765,Paid Social > Affiliate,0
+1766,Display > Paid Search > Display > Paid Search > Paid Search > Email,0
+1767,Email > Direct,0
+1768,Email > Organic Search > Display > Affiliate > Display > Email,0
+1769,Paid Social > Organic Search > Email,0
+1770,Organic Search > Direct,0
+1771,Paid Search,0
+1772,Email,0
+1773,Direct > Paid Search,0
+1774,Display > Paid Search,0
+1775,Direct,0
+1776,Direct > Paid Social > Direct,0
+1777,Organic Search > Email > Affiliate,0
+1778,Paid Search,0
+1779,Display > Paid Social > Paid Social > Display > Direct > Affiliate,0
+1780,Organic Search > Direct > Affiliate > Paid Search > Paid Search,0
+1781,Paid Social > Display,0
+1782,Email > Direct > Paid Search > Direct > Paid Search,0
+1783,Paid Social > Paid Search > Paid Search > Direct > Paid Search,0
+1784,Paid Social > Organic Search > Display,0
+1785,Paid Social > Direct > Paid Social > Display > Affiliate > Email > Display,0
+1786,Display > Display > Display,0
+1787,Paid Social,0
+1788,Display > Email,0
+1789,Paid Search > Display > Organic Search > Affiliate > Organic Search,0
+1790,Direct > Direct,0
+1791,Paid Search > Display > Display > Email > Paid Search,0
+1792,Paid Social > Direct > Affiliate > Direct > Organic Search,0
+1793,Paid Social > Direct,0
+1794,Direct,0
+1795,Paid Social > Affiliate,0
+1796,Organic Search > Organic Search > Paid Social > Display > Email > Paid Social,0
+1797,Affiliate > Direct,0
+1798,Email,0
+1799,Organic Search > Paid Search,0
+1800,Display > Paid Social,0
+1801,Paid Social > Paid Social > Organic Search > Paid Search > Paid Social > Paid Social > Display > Direct > Email > Email,0
+1802,Display > Paid Search,0
+1803,Organic Search > Organic Search > Paid Search > Paid Search > Affiliate,0
+1804,Direct,0
+1805,Paid Social > Affiliate,0
+1806,Display > Email > Email > Affiliate > Direct,0
+1807,Display > Display > Organic Search > Email,0
+1808,Organic Search > Affiliate > Display > Display > Display > Display > Direct > Paid Social > Paid Search > Email,0
+1809,Affiliate > Paid Search > Paid Search,0
+1810,Organic Search > Paid Search > Affiliate > Direct,0
+1811,Email > Organic Search > Display > Display > Display > Display > Paid Search,0
+1812,Paid Social > Email,0
+1813,Organic Search > Direct > Display,0
+1814,Display > Email,0
+1815,Display > Display > Display > Direct,0
+1816,Organic Search,0
+1817,Display > Organic Search > Paid Search,0
+1818,Organic Search > Email > Paid Social > Paid Search,0
+1819,Organic Search > Display,0
+1820,Affiliate,0
+1821,Organic Search > Display > Affiliate > Email,0
+1822,Display > Display > Paid Search > Affiliate > Paid Search,0
+1823,Paid Search,0
+1824,Paid Search,0
+1825,Paid Social > Display > Email > Direct > Email > Email > Direct,1
+1826,Direct,0
+1827,Display > Affiliate > Organic Search > Affiliate > Email,0
+1828,Paid Social > Display,0
+1829,Display > Affiliate > Paid Search,0
+1830,Paid Search,0
+1831,Paid Social,0
+1832,Affiliate,0
+1833,Paid Social > Direct > Email,1
+1834,Paid Social > Paid Social > Paid Search > Email,1
+1835,Paid Social > Direct,0
+1836,Paid Social > Affiliate > Email > Display > Affiliate,0
+1837,Direct,0
+1838,Direct,0
+1839,Direct,0
+1840,Paid Search > Display > Paid Search > Affiliate > Paid Search,1
+1841,Paid Search,0
+1842,Display > Direct,0
+1843,Affiliate,0
+1844,Display > Paid Social > Direct > Affiliate > Paid Search > Affiliate > Direct,0
+1845,Display > Email > Affiliate,0
+1846,Display > Paid Social > Paid Search,0
+1847,Email > Paid Social > Direct > Display > Paid Search > Direct > Affiliate,0
+1848,Display > Affiliate,0
+1849,Organic Search > Organic Search,0
+1850,Paid Social > Affiliate,0
+1851,Organic Search > Direct,0
+1852,Display > Paid Social > Organic Search,0
+1853,Organic Search,0
+1854,Organic Search,0
+1855,Paid Search,0
+1856,Display > Paid Search,0
+1857,Email > Email > Organic Search > Email > Email,0
+1858,Paid Search > Direct > Paid Search > Paid Search > Direct > Affiliate,1
+1859,Paid Search > Direct,0
+1860,Email,0
+1861,Organic Search > Paid Search > Paid Search,0
+1862,Organic Search > Display > Affiliate > Paid Search,0
+1863,Paid Social > Display > Paid Search,0
+1864,Paid Social > Organic Search,0
+1865,Paid Social,0
+1866,Display > Display > Affiliate,0
+1867,Paid Search > Direct > Direct > Paid Social,0
+1868,Paid Search,0
+1869,Paid Search,0
+1870,Display > Email > Paid Search,0
+1871,Direct,0
+1872,Paid Search,0
+1873,Email,0
+1874,Email,0
+1875,Organic Search,0
+1876,Display > Paid Search > Paid Search > Paid Search,0
+1877,Email > Display > Paid Social > Direct > Paid Social > Direct,0
+1878,Paid Search,0
+1879,Paid Social > Display > Affiliate,0
+1880,Paid Social > Organic Search,0
+1881,Display > Paid Social > Paid Search,0
+1882,Affiliate,0
+1883,Direct,0
+1884,Display > Affiliate > Paid Search > Affiliate,0
+1885,Direct > Organic Search > Display > Paid Search,0
+1886,Organic Search > Organic Search > Paid Social > Paid Social > Display > Email > Paid Search,0
+1887,Paid Search > Paid Search,0
+1888,Email > Affiliate,0
+1889,Display,0
+1890,Display > Paid Social > Paid Search > Direct > Paid Search,0
+1891,Paid Social > Paid Social,0
+1892,Email,0
+1893,Display > Email,0
+1894,Paid Social > Paid Search,0
+1895,Paid Search > Display > Direct,0
+1896,Paid Search > Organic Search > Email,0
+1897,Paid Social > Organic Search > Direct > Direct > Direct > Paid Social > Paid Search > Paid Search > Paid Search > Email > Paid Social,1
+1898,Display > Organic Search > Email,0
+1899,Paid Social > Affiliate > Affiliate,0
+1900,Paid Social > Affiliate,0
+1901,Direct > Direct > Paid Social > Direct,0
+1902,Paid Social,0
+1903,Organic Search > Display > Direct,0
+1904,Paid Search,0
+1905,Paid Social > Email,0
+1906,Organic Search > Display,1
+1907,Paid Search > Display > Affiliate,0
+1908,Organic Search > Paid Search,0
+1909,Email,0
+1910,Paid Search > Paid Social > Paid Social > Paid Search > Direct > Email > Organic Search > Paid Search > Display > Direct,0
+1911,Email > Direct > Direct,0
+1912,Paid Search,0
+1913,Display > Organic Search > Display,0
+1914,Direct > Email,0
+1915,Paid Social > Affiliate,0
+1916,Affiliate > Direct > Display > Email,0
+1917,Display > Paid Search,0
+1918,Direct,0
+1919,Paid Social > Paid Search > Affiliate,0
+1920,Organic Search,0
+1921,Organic Search > Paid Social > Paid Social,0
+1922,Paid Social > Direct,0
+1923,Paid Search,0
+1924,Paid Social > Paid Social > Organic Search > Direct > Email > Direct,0
+1925,Affiliate > Direct,1
+1926,Paid Search,0
+1927,Organic Search,0
+1928,Paid Search > Direct > Paid Search,0
+1929,Paid Search,0
+1930,Direct,0
+1931,Display > Display > Paid Search,0
+1932,Display > Organic Search > Display > Paid Social > Affiliate > Email > Paid Social > Paid Search > Email,0
+1933,Organic Search > Paid Search,0
+1934,Paid Social > Paid Social > Affiliate,0
+1935,Paid Social > Organic Search > Display > Paid Search,0
+1936,Email > Paid Social > Affiliate,0
+1937,Organic Search > Paid Social > Email,0
+1938,Paid Social > Organic Search > Paid Search > Email,0
+1939,Paid Search > Organic Search > Paid Social > Affiliate > Paid Social > Display > Paid Search > Direct,0
+1940,Display > Paid Social > Paid Search > Email > Direct > Paid Search,0
+1941,Display > Paid Search,0
+1942,Affiliate,0
+1943,Paid Search > Email > Email > Email > Paid Search > Paid Search > Direct > Paid Search > Direct > Direct,0
+1944,Direct,0
+1945,Affiliate,0
+1946,Display > Affiliate,0
+1947,Organic Search > Email > Paid Social > Organic Search > Paid Social > Direct > Paid Search,0
+1948,Display > Email > Display > Affiliate > Direct,0
+1949,Affiliate,1
+1950,Organic Search,0
+1951,Display > Paid Search,0
+1952,Display > Paid Social > Display > Email > Email > Paid Social > Paid Search > Organic Search > Email,0
+1953,Paid Search,0
+1954,Paid Search,0
+1955,Organic Search > Display > Paid Social,0
+1956,Paid Social,0
+1957,Paid Search > Display,0
+1958,Display > Email,0
+1959,Display > Affiliate,0
+1960,Organic Search,0
+1961,Direct,0
+1962,Paid Search,0
+1963,Organic Search > Organic Search > Paid Search > Paid Search > Affiliate,0
+1964,Paid Social > Paid Social > Paid Search > Display > Paid Search > Paid Search,0
+1965,Display > Paid Search,0
+1966,Display > Organic Search > Email > Organic Search,0
+1967,Organic Search > Display > Paid Social > Organic Search > Affiliate,0
+1968,Paid Social > Display > Email > Paid Search,0
+1969,Display > Display > Display > Display > Direct > Email,0
+1970,Display > Affiliate > Display > Display > Paid Search > Direct > Paid Search > Direct > Affiliate > Direct,0
+1971,Paid Social,0
+1972,Direct,0
+1973,Display > Direct,0
+1974,Organic Search > Display > Email > Direct,1
+1975,Display > Paid Social,0
+1976,Paid Social > Email,0
+1977,Affiliate,0
+1978,Paid Social > Paid Search,0
+1979,Display > Direct > Display,0
+1980,Organic Search > Display > Display > Paid Search,0
+1981,Display > Email > Paid Social > Email,0
+1982,Display > Display > Paid Search > Paid Search > Organic Search > Organic Search,0
+1983,Display > Direct,0
+1984,Display > Affiliate,0
+1985,Email > Display > Direct,0
+1986,Display > Paid Search > Direct,0
+1987,Paid Social > Direct,0
+1988,Direct,0
+1989,Display > Paid Search > Direct,0
+1990,Paid Social > Paid Social > Direct > Affiliate > Direct > Organic Search > Email,0
+1991,Display > Paid Social > Display,0
+1992,Paid Search > Affiliate,0
+1993,Organic Search > Direct > Direct,0
+1994,Paid Search,0
+1995,Display > Organic Search > Email,0
+1996,Direct > Direct > Direct,0
+1997,Paid Social,1
+1998,Paid Social > Display > Paid Social > Paid Search > Affiliate > Paid Social > Email > Organic Search,0
+1999,Direct,0

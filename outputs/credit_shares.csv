@@ -1,0 +1,99 @@
+world,model,channel,credit_share_pct
+Awareness matters,True incremental,Display,12.02
+Awareness matters,True incremental,Paid Social,27.56
+Awareness matters,True incremental,Organic Search,15.48
+Awareness matters,True incremental,Paid Search,28.84
+Awareness matters,True incremental,Email,11.64
+Awareness matters,True incremental,Affiliate,2.11
+Awareness matters,True incremental,Direct,2.37
+Awareness matters,Last touch,Display,3.15
+Awareness matters,Last touch,Paid Social,5.14
+Awareness matters,Last touch,Organic Search,10.18
+Awareness matters,Last touch,Paid Search,26.35
+Awareness matters,Last touch,Email,18.39
+Awareness matters,Last touch,Affiliate,12.84
+Awareness matters,Last touch,Direct,23.95
+Awareness matters,First touch,Display,25.5
+Awareness matters,First touch,Paid Social,28.77
+Awareness matters,First touch,Organic Search,15.18
+Awareness matters,First touch,Paid Search,13.29
+Awareness matters,First touch,Email,8.39
+Awareness matters,First touch,Affiliate,3.41
+Awareness matters,First touch,Direct,5.47
+Awareness matters,Linear,Display,13.67
+Awareness matters,Linear,Paid Social,16.56
+Awareness matters,Linear,Organic Search,12.62
+Awareness matters,Linear,Paid Search,20.08
+Awareness matters,Linear,Email,13.56
+Awareness matters,Linear,Affiliate,8.41
+Awareness matters,Linear,Direct,15.1
+Awareness matters,Time decay,Display,8.52
+Awareness matters,Time decay,Paid Social,11.09
+Awareness matters,Time decay,Organic Search,11.43
+Awareness matters,Time decay,Paid Search,23.13
+Awareness matters,Time decay,Email,15.89
+Awareness matters,Time decay,Affiliate,10.64
+Awareness matters,Time decay,Direct,19.3
+Awareness matters,Position based,Display,14.07
+Awareness matters,Position based,Paid Social,16.8
+Awareness matters,Position based,Organic Search,12.67
+Awareness matters,Position based,Paid Search,19.93
+Awareness matters,Position based,Email,13.45
+Awareness matters,Position based,Affiliate,8.24
+Awareness matters,Position based,Direct,14.84
+Awareness matters,Markov chain,Display,14.84
+Awareness matters,Markov chain,Paid Social,15.57
+Awareness matters,Markov chain,Organic Search,12.5
+Awareness matters,Markov chain,Paid Search,18.03
+Awareness matters,Markov chain,Email,13.54
+Awareness matters,Markov chain,Affiliate,9.68
+Awareness matters,Markov chain,Direct,15.83
+Search does the heavy lifting,True incremental,Display,4.23
+Search does the heavy lifting,True incremental,Paid Social,8.79
+Search does the heavy lifting,True incremental,Organic Search,18.79
+Search does the heavy lifting,True incremental,Paid Search,46.49
+Search does the heavy lifting,True incremental,Email,17.14
+Search does the heavy lifting,True incremental,Affiliate,2.48
+Search does the heavy lifting,True incremental,Direct,2.09
+Search does the heavy lifting,Last touch,Display,2.58
+Search does the heavy lifting,Last touch,Paid Social,3.68
+Search does the heavy lifting,Last touch,Organic Search,10.38
+Search does the heavy lifting,Last touch,Paid Search,29.92
+Search does the heavy lifting,Last touch,Email,18.91
+Search does the heavy lifting,Last touch,Affiliate,11.98
+Search does the heavy lifting,Last touch,Direct,22.54
+Search does the heavy lifting,First touch,Display,24.4
+Search does the heavy lifting,First touch,Paid Social,25.1
+Search does the heavy lifting,First touch,Organic Search,16.19
+Search does the heavy lifting,First touch,Paid Search,16.06
+Search does the heavy lifting,First touch,Email,9.34
+Search does the heavy lifting,First touch,Affiliate,3.48
+Search does the heavy lifting,First touch,Direct,5.43
+Search does the heavy lifting,Linear,Display,12.74
+Search does the heavy lifting,Linear,Paid Social,13.82
+Search does the heavy lifting,Linear,Organic Search,13.13
+Search does the heavy lifting,Linear,Paid Search,23.32
+Search does the heavy lifting,Linear,Email,14.37
+Search does the heavy lifting,Linear,Affiliate,8.16
+Search does the heavy lifting,Linear,Direct,14.46
+Search does the heavy lifting,Time decay,Display,7.68
+Search does the heavy lifting,Time decay,Paid Social,8.9
+Search does the heavy lifting,Time decay,Organic Search,11.78
+Search does the heavy lifting,Time decay,Paid Search,26.5
+Search does the heavy lifting,Time decay,Email,16.59
+Search does the heavy lifting,Time decay,Affiliate,10.17
+Search does the heavy lifting,Time decay,Direct,18.39
+Search does the heavy lifting,Position based,Display,13.19
+Search does the heavy lifting,Position based,Paid Social,14.16
+Search does the heavy lifting,Position based,Organic Search,13.24
+Search does the heavy lifting,Position based,Paid Search,23.13
+Search does the heavy lifting,Position based,Email,14.21
+Search does the heavy lifting,Position based,Affiliate,7.9
+Search does the heavy lifting,Position based,Direct,14.17
+Search does the heavy lifting,Markov chain,Display,14.66
+Search does the heavy lifting,Markov chain,Paid Social,15.08
+Search does the heavy lifting,Markov chain,Organic Search,12.58
+Search does the heavy lifting,Markov chain,Paid Search,19.27
+Search does the heavy lifting,Markov chain,Email,13.72
+Search does the heavy lifting,Markov chain,Affiliate,9.35
+Search does the heavy lifting,Markov chain,Direct,15.33

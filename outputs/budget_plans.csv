@@ -1,0 +1,71 @@
+world,model,channel,current_spend,planned_spend
+Awareness matters,True incremental,Display,5259,7889
+Awareness matters,True incremental,Paid Social,15931,23896
+Awareness matters,True incremental,Paid Search,38391,33265
+Awareness matters,True incremental,Email,715,1072
+Awareness matters,True incremental,Affiliate,15532,9706
+Awareness matters,Last touch,Display,5259,4785
+Awareness matters,Last touch,Paid Social,15931,10500
+Awareness matters,Last touch,Paid Search,38391,39989
+Awareness matters,Last touch,Email,715,1072
+Awareness matters,Last touch,Affiliate,15532,19482
+Awareness matters,First touch,Display,5259,7889
+Awareness matters,First touch,Paid Social,15931,23896
+Awareness matters,First touch,Paid Search,38391,30594
+Awareness matters,First touch,Email,715,1072
+Awareness matters,First touch,Affiliate,15532,12377
+Awareness matters,Linear,Display,5259,7889
+Awareness matters,Linear,Paid Social,15931,23896
+Awareness matters,Linear,Paid Search,38391,30287
+Awareness matters,Linear,Email,715,1072
+Awareness matters,Linear,Affiliate,15532,12684
+Awareness matters,Time decay,Display,5259,7889
+Awareness matters,Time decay,Paid Social,15931,16530
+Awareness matters,Time decay,Paid Search,38391,34480
+Awareness matters,Time decay,Email,715,1072
+Awareness matters,Time decay,Affiliate,15532,15857
+Awareness matters,Position based,Display,5259,7889
+Awareness matters,Position based,Paid Social,15931,23896
+Awareness matters,Position based,Paid Search,38391,30402
+Awareness matters,Position based,Email,715,1072
+Awareness matters,Position based,Affiliate,15532,12569
+Awareness matters,Markov chain,Display,5259,7889
+Awareness matters,Markov chain,Paid Social,15931,23896
+Awareness matters,Markov chain,Paid Search,38391,28018
+Awareness matters,Markov chain,Email,715,1072
+Awareness matters,Markov chain,Affiliate,15532,14953
+Search does the heavy lifting,True incremental,Display,5259,4672
+Search does the heavy lifting,True incremental,Paid Social,15931,9724
+Search does the heavy lifting,True incremental,Paid Search,38391,51400
+Search does the heavy lifting,True incremental,Email,715,1072
+Search does the heavy lifting,True incremental,Affiliate,15532,8960
+Search does the heavy lifting,Last touch,Display,5259,3745
+Search does the heavy lifting,Last touch,Paid Social,15931,10221
+Search does the heavy lifting,Last touch,Paid Search,38391,43410
+Search does the heavy lifting,Last touch,Email,715,1072
+Search does the heavy lifting,Last touch,Affiliate,15532,17380
+Search does the heavy lifting,First touch,Display,5259,7889
+Search does the heavy lifting,First touch,Paid Social,15931,23896
+Search does the heavy lifting,First touch,Paid Search,38391,30594
+Search does the heavy lifting,First touch,Email,715,1072
+Search does the heavy lifting,First touch,Affiliate,15532,12377
+Search does the heavy lifting,Linear,Display,5259,7889
+Search does the heavy lifting,Linear,Paid Social,15931,20395
+Search does the heavy lifting,Linear,Paid Search,38391,34430
+Search does the heavy lifting,Linear,Email,715,1072
+Search does the heavy lifting,Linear,Affiliate,15532,12042
+Search does the heavy lifting,Time decay,Display,5259,7889
+Search does the heavy lifting,Time decay,Paid Social,15931,13053
+Search does the heavy lifting,Time decay,Paid Search,38391,38893
+Search does the heavy lifting,Time decay,Email,715,1072
+Search does the heavy lifting,Time decay,Affiliate,15532,14921
+Search does the heavy lifting,Position based,Display,5259,7889
+Search does the heavy lifting,Position based,Paid Social,15931,20954
+Search does the heavy lifting,Position based,Paid Search,38391,34224
+Search does the heavy lifting,Position based,Email,715,1072
+Search does the heavy lifting,Position based,Affiliate,15532,11690
+Search does the heavy lifting,Markov chain,Display,5259,7889
+Search does the heavy lifting,Markov chain,Paid Social,15931,23080
+Search does the heavy lifting,Markov chain,Paid Search,38391,29489
+Search does the heavy lifting,Markov chain,Email,715,1072
+Search does the heavy lifting,Markov chain,Affiliate,15532,14299

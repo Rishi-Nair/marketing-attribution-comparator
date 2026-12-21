@@ -1,0 +1,15 @@
+world,model,credit_misallocated_pct,budget_plan_change_in_conversions_pct
+Awareness matters,True incremental,0.0,6.67
+Awareness matters,Last touch,39.1,-1.35
+Awareness matters,First touch,19.1,6.07
+Awareness matters,Linear,22.6,6.0
+Awareness matters,Time decay,29.7,3.21
+Awareness matters,Position based,22.5,6.03
+Awareness matters,Markov chain,25.8,5.47
+Search does the heavy lifting,True incremental,0.0,6.41
+Search does the heavy lifting,Last touch,31.7,3.5
+Search does the heavy lifting,First touch,40.8,1.48
+Search does the heavy lifting,Linear,31.6,2.58
+Search does the heavy lifting,Time decay,27.5,3.26
+Search does the heavy lifting,Position based,31.8,2.57
+Search does the heavy lifting,Markov chain,36.8,0.92
